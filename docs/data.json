@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:19:05.717Z",
+ "updated_at": "2026-12-08T21:20:17.195Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1668,6 +1668,52 @@
    ],
    "updated": "2026-12-08T12:40:20.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a255ac3f14d597f"
+  },
+  {
+   "key": "nxpsemiconductors|technicalintern",
+   "first_seen": "2026-12-08T12:42:53.000Z",
+   "company": "NXP Semiconductors",
+   "role": "Technical Intern",
+   "stipend": "INR 52,000/Month",
+   "location": "Noida/Bangalore/Pune/Hyderabad",
+   "deadline": "9-12-2026 (3.00 pm)",
+   "min_cgpa": 9,
+   "other_criteria": "2027 Passing out",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "M.Tech ECE",
+    "CSE related branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "CGPA 8.4 < 9",
+    "2027 Passing out"
+   ],
+   "updated": "2026-12-08T12:42:53.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a255a91256e17fe"
+  },
+  {
+   "key": "homefirstfinancecompany|softwareengineerintern",
+   "first_seen": "2026-12-08T12:54:26.000Z",
+   "company": "Home First Finance Company",
+   "role": "Software Engineer Intern",
+   "stipend": "INR 35,000 per month",
+   "location": "HomeFirst Head Office – Andheri East, Mumbai",
+   "apply_link": "https://forms.gle/VCvug4hGjiphVZNt8",
+   "deadline": "1 pm tomorrow",
+   "min_cgpa": 6,
+   "min_10th": 80,
+   "min_12th": 80,
+   "arrears_allowed": 0,
+   "other_criteria": "BTech final year students (All B.Techs), No backlogs in any previously completed semesters, Familiarity with at least one of the relevant tools/technologies (Java, Kotlin, JavaScript or Salesforce platform)",
+   "apply_via": "Other / see mail",
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 80%",
+    "BTech final year students (All B.Techs), No backlogs in any previously completed semesters, Familiarity with at least one of the relevant tools/technologies (Java, Kotlin, JavaScript or Salesforce platform)"
+   ],
+   "updated": "2026-12-08T12:54:26.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a255b9dfeb12f39"
   }
  ],
  "shortlists": []
