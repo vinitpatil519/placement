@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:18:09.722Z",
+ "updated_at": "2026-12-08T21:19:05.717Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1620,6 +1620,54 @@
    ],
    "updated": "2026-12-08T07:53:43.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a254a4791d93335"
+  },
+  {
+   "key": "ashokleyland|teammemberproductdevelopment",
+   "first_seen": "2026-12-08T12:19:16.000Z",
+   "company": "Ashok Leyland",
+   "role": "Team Member Product Development",
+   "ppo_ctc": "14 LPA",
+   "location": "Pan India",
+   "apply_link": "https://www.ashokleyland.com",
+   "deadline": "09th December 2026 (12.00 Noon)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "Batch: 2027; No standing arrears and any history of arrears at the time of application. 60% or equivalent CGPA in Grade X, Grade XII, UG & PG (upto Sem 2).",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "M. Tech ( MECH / EEE)"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (M. Tech ( MECH / EEE))",
+    "Batch: 2027; No standing arrears and any history of arrears at the time of application. 60% or equivalent CGPA in Grade X, Grade XII, UG & PG (upto Sem 2)."
+   ],
+   "updated": "2026-12-08T12:19:16.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a25598ebc3af494"
+  },
+  {
+   "key": "gigabyte|areasalesmanager",
+   "first_seen": "2026-12-08T12:40:20.000Z",
+   "company": "Gigabyte Technology (India) Pvt. Ltd.",
+   "role": "Area Sales Manager",
+   "stipend": "Rs 80,000 per month",
+   "ppo_ctc": "13 LPA",
+   "location": "Pan India",
+   "deadline": "11 am tomorrow",
+   "other_criteria": "Computer Science or IT background required. MBA is a plus. 2027 graduates. Must be local to the job location and know the area.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Computer Science",
+    "IT"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Computer Science or IT background required. MBA is a plus. 2027 graduates. Must be local to the job location and know the area."
+   ],
+   "updated": "2026-12-08T12:40:20.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a255ac3f14d597f"
   }
  ],
  "shortlists": []
