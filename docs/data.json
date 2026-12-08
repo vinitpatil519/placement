@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:54:27.707Z",
+ "updated_at": "2026-12-08T19:57:32.894Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -611,6 +611,98 @@
    ],
    "updated": "2026-12-02T09:35:03.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2361c39fd1377e"
+  },
+  {
+   "key": "ribboncommunications|networkingtestingengineer",
+   "first_seen": "2026-12-02T10:41:16.000Z",
+   "company": "Ribbon Communications",
+   "role": "Networking Testing Engineer",
+   "stipend": "35000",
+   "ppo_ctc": "10.78 LPA",
+   "location": "Airoli, Mumbai",
+   "apply_link": "www.ribboncommunications.com",
+   "deadline": "3rd December 2026 (4.00 pm)",
+   "min_cgpa": 7,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech ECE"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (B.Tech ECE)",
+    "2027 Batch, No Standing Arrears"
+   ],
+   "updated": "2026-12-02T10:46:59.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23658e86b34195"
+  },
+  {
+   "key": "superfone|techsupporttrainee",
+   "first_seen": "2026-12-02T10:49:49.000Z",
+   "company": "Superfone",
+   "role": "Tech Support Trainee",
+   "stipend": "25k ( 20K fixed +5 k performance bonus)",
+   "location": "Bangalore",
+   "deadline": "03rd December 2026 (2.00 pm)",
+   "other_criteria": "Hindi fluency is a mandatory requirement",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MCA",
+    "M.Tech CSE/IT"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Hindi fluency is a mandatory requirement"
+   ],
+   "updated": "2026-12-02T10:49:49.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2365b8121249de"
+  },
+  {
+   "key": "superfone|businessdevelopmentexecutivebde",
+   "first_seen": "2026-12-02T10:49:49.000Z",
+   "company": "Superfone",
+   "role": "Business Development Executive (BDE)",
+   "stipend": "25k ( 20K fixed +5 k performance bonus)",
+   "ppo_ctc": "4-4.5 LPA",
+   "location": "Bangalore",
+   "deadline": "03rd December 2026 (2.00 pm)",
+   "other_criteria": "Open to any student with a genuine interest in sales. Hindi fluency is a mandatory requirement.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MBA"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (MBA)",
+    "Open to any student with a genuine interest in sales. Hindi fluency is a mandatory requirement."
+   ],
+   "updated": "2026-12-02T10:49:49.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2365b8121249de"
+  },
+  {
+   "key": "superfone|clientonboardingandcustomersuccess",
+   "first_seen": "2026-12-02T10:49:49.000Z",
+   "company": "Superfone",
+   "role": "Client Onboarding and Customer Success",
+   "stipend": "25k ( 20K fixed +5 k performance bonus)",
+   "ppo_ctc": "4-4.5 LPA",
+   "location": "Bangalore",
+   "deadline": "03rd December 2026 (2.00 pm)",
+   "other_criteria": "Hindi fluency is a mandatory requirement",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MBA"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (MBA)",
+    "Hindi fluency is a mandatory requirement"
+   ],
+   "updated": "2026-12-02T10:49:49.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2365b8121249de"
   }
  ],
  "shortlists": []
