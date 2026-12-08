@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:06:17.048Z",
+ "updated_at": "2026-12-08T21:08:46.658Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1482,6 +1482,31 @@
    ],
    "updated": "2026-12-07T12:08:08.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a25066ec37cc634"
+  },
+  {
+   "key": "schneiderelectric|flextooldeveloperintern",
+   "first_seen": "2026-12-08T04:32:12.000Z",
+   "company": "Schneider Electric",
+   "role": "FlexTool Developer Intern",
+   "stipend": "35000",
+   "apply_link": "se.com",
+   "deadline": "08-12-2026 (4.00pm)",
+   "min_cgpa": 6.5,
+   "min_10th": 65,
+   "min_12th": 65,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, fluent in Python coding, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.TECH CSE",
+    "IT related branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch, fluent in Python coding, No Standing Arrears"
+   ],
+   "updated": "2026-12-08T04:32:12.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a253e7d096940d4"
   }
  ],
  "shortlists": []
