@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:35:24.608Z",
+ "updated_at": "2026-12-08T19:40:35.565Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -491,6 +491,102 @@
    ],
    "updated": "2026-12-01T11:53:39.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a23174fcead8a84"
+  },
+  {
+   "key": "jjglobalsourcing|softwareengineer",
+   "first_seen": "2026-12-01T12:44:38.000Z",
+   "company": "J&J Global Sourcing LLP",
+   "role": "Software Engineer",
+   "stipend": "20,000",
+   "ppo_ctc": "7.20 LPA",
+   "location": "Gurgaon",
+   "apply_link": "https://jandjsourcing.com/",
+   "deadline": "02-12-2026 10am",
+   "min_cgpa": 8,
+   "min_10th": 75,
+   "min_12th": 75,
+   "arrears_allowed": 0,
+   "other_criteria": "No backlog allowed during entire duration of course. Academic gap (after HSc.) allowed: No.",
+   "apply_via": "NeoPAT only",
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 75%",
+    "No backlog allowed during entire duration of course. Academic gap (after HSc.) allowed: No."
+   ],
+   "updated": "2026-12-01T12:44:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
+  },
+  {
+   "key": "jjglobalsourcing|sourcinganalyst",
+   "first_seen": "2026-12-01T12:44:38.000Z",
+   "company": "J&J Global Sourcing LLP",
+   "role": "Sourcing Analyst",
+   "stipend": "20,000",
+   "ppo_ctc": "7.20 LPA",
+   "location": "Gurgaon",
+   "apply_link": "https://jandjsourcing.com/",
+   "deadline": "02-12-2026 10am",
+   "min_cgpa": 8,
+   "min_10th": 75,
+   "min_12th": 75,
+   "arrears_allowed": 1,
+   "other_criteria": "1 Backlog allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No.",
+   "apply_via": "NeoPAT only",
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 75%",
+    "1 Backlog allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No."
+   ],
+   "updated": "2026-12-01T12:44:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
+  },
+  {
+   "key": "jjglobalsourcing|technicalqualityengineer",
+   "first_seen": "2026-12-01T12:44:38.000Z",
+   "company": "J&J Global Sourcing LLP",
+   "role": "Technical Quality Engineer",
+   "stipend": "20,000",
+   "ppo_ctc": "4.80 LPA",
+   "location": "Gurgaon",
+   "apply_link": "https://jandjsourcing.com/",
+   "deadline": "02-12-2026 10am",
+   "min_cgpa": 7.5,
+   "min_10th": 75,
+   "min_12th": 75,
+   "arrears_allowed": 2,
+   "other_criteria": "2 Backlogs allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No.",
+   "apply_via": "NeoPAT only",
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 75%",
+    "2 Backlogs allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No."
+   ],
+   "updated": "2026-12-01T12:44:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
+  },
+  {
+   "key": "jjglobalsourcing|accountingexecutive",
+   "first_seen": "2026-12-01T12:44:38.000Z",
+   "company": "J&J Global Sourcing LLP",
+   "role": "Accounting Executive",
+   "stipend": "20,000",
+   "ppo_ctc": "6 LPA",
+   "location": "Gurgaon",
+   "apply_link": "https://jandjsourcing.com/",
+   "deadline": "02-12-2026 10am",
+   "min_cgpa": 7.5,
+   "min_10th": 75,
+   "min_12th": 75,
+   "arrears_allowed": 1,
+   "other_criteria": "1 Backlog allowed during entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No.",
+   "apply_via": "NeoPAT only",
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 75%",
+    "1 Backlog allowed during entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No."
+   ],
+   "updated": "2026-12-01T12:44:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
   }
  ],
  "shortlists": []
