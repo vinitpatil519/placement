@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:55:10.245Z",
+ "updated_at": "2026-12-08T20:58:07.347Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -130,10 +130,10 @@
   {
    "key": "arrise|",
    "first_seen": "2026-11-30T07:46:09.000Z",
-   "company": "Arrise Solutions (India) Pvt. Ltd.",
+   "company": "Arrise Solutions",
    "stipend": "30000",
    "ppo_ctc": "₹ 11 Fixed &1 lakh variable",
-   "location": "Pan India",
+   "location": "own location",
    "apply_link": "https://arrise.com/",
    "deadline": "01st December 2026 (12.00 Noon)",
    "min_cgpa": 6,
@@ -150,8 +150,8 @@
    "reasons": [
     "2027 Batch, No Standing Arrears, 60% or 6.0 CGPA in Pursuing Degree and UG (for PGs)"
    ],
-   "updated": "2026-11-30T07:46:09.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a22b6bf06de2ca2"
+   "updated": "2026-12-07T04:21:47.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24eb7f88f01aff"
   },
   {
    "key": "joulestowatts|enterprisecontextarchitectecaenterprisecontextintern",
@@ -389,19 +389,19 @@
   {
    "key": "aumyaaconsultingservices|engineer",
    "first_seen": "2026-12-01T10:02:35.000Z",
-   "company": "Aumyaa Consulting Services LLP",
+   "company": "Aumyaa Consulting Services",
    "role": "Engineer",
    "stipend": "20,000 pm",
    "ppo_ctc": "6 lakhs",
-   "location": "Noida and Work from Home",
-   "apply_link": "https://www.aumyaa.com/",
-   "deadline": "02.12.2026 (10:00 am)",
+   "location": "Own location",
+   "apply_link": "https://forms.cloud.microsoft/r/BjzAF2qRHf",
+   "deadline": "Monday 7th December, 2026 from 8:00 pm to 8:20 pm",
    "min_cgpa": 6,
    "min_10th": 60,
    "min_12th": 60,
    "arrears_allowed": 0,
    "other_criteria": "2027 Batch",
-   "apply_via": "NeoPAT only",
+   "apply_via": "Other / see mail",
    "branches": [
     "ALL B. Tech Branches"
    ],
@@ -410,8 +410,8 @@
     "Branch not listed (ALL B. Tech Branches)",
     "2027 Batch"
    ],
-   "updated": "2026-12-01T10:02:35.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a2310f4c5302873"
+   "updated": "2026-12-07T04:16:44.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24eb8cc1cf1854"
   },
   {
    "key": "jioplatforms|softwaredevelopmentengineerget",
