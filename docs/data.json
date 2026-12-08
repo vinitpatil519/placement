@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:44:10.823Z",
+ "updated_at": "2026-12-08T20:45:04.453Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1159,6 +1159,33 @@
    ],
    "updated": "2026-12-04T11:09:01.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a240bf323e7ac9d"
+  },
+  {
+   "key": "hsbc|intern",
+   "first_seen": "2026-12-04T11:28:19.000Z",
+   "company": "HSBC",
+   "role": "Intern",
+   "stipend": "65,000",
+   "ppo_ctc": "14LPA",
+   "location": "Pan india",
+   "apply_link": "http://home.global.hsbc",
+   "deadline": "05-12-2026   03.00 pm",
+   "min_cgpa": 6.5,
+   "min_10th": 65,
+   "min_12th": 65,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch; % in Pursuing Degree – 65% or 6.5 CGPA; % in UG (for PGs) – 65% or 6.5 CGPA; No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B. Tech CSE branches",
+    "B.Tech IT"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch; % in Pursuing Degree – 65% or 6.5 CGPA; % in UG (for PGs) – 65% or 6.5 CGPA; No Standing Arrears"
+   ],
+   "updated": "2026-12-04T11:28:19.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a240cfb3eb23ab4"
   }
  ],
  "shortlists": []
