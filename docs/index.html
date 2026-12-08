@@ -108,7 +108,9 @@ footer{color:var(--muted);font-size:.78rem;margin-top:16px}
 <script>
 const $ = s => document.querySelector(s);
 let data = { opportunities: [], shortlists: [] };
-let tab = 'opps', sortKey = 'first_seen', sortDir = -1;
+let tab = 'opps', sortKey = 'received', sortDir = -1;
+// Newest mail about a company first. 'received' = latest mail date for that company.
+const received = o => o.updated || o.first_seen || '';
 $('#elig').checked = localStorage.getItem('eligOnly') === '1';
 
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -133,18 +135,20 @@ function render() {
   if (tab === 'opps') {
     let rows = opps.filter(match);
     if ($('#elig').checked) rows = rows.filter(o => o.eligible === 'yes');
-    rows.sort((a, b) => String(a[sortKey] ?? '').localeCompare(String(b[sortKey] ?? ''), undefined, { numeric: true }) * sortDir);
-    const head = [['company','Company'],['stipend','Stipend'],['ppo_ctc','PPO / CTC'],['location','Location'],['eligible','Eligible'],['apply_via','Where to apply'],['deadline','Deadline']];
+    const key = o => sortKey === 'received' ? received(o) : String(o[sortKey] ?? '');
+    rows.sort((a, b) => (key(a).localeCompare(key(b), undefined, { numeric: true }) || received(a).localeCompare(received(b))) * sortDir);
+    const head = [['company','Company'],['stipend','Stipend'],['ppo_ctc','PPO / CTC'],['location','Location'],['eligible','Eligible'],['apply_via','Where to apply'],['deadline','Deadline'],['received','Received']];
     $('#view').innerHTML = rows.length ? `<table><thead><tr>${head.map(([k,t]) => `<th data-k="${k}">${t}${sortKey===k?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead><tbody>${rows.map(o => {
       const link = safeUrl(o.apply_link), mail = safeUrl(o.mail_link);
       return `<tr>
-        <td class="first"><div class="co">${esc(o.company)}${o.shortlisted ? `<span class="pill sl">Shortlisted</span>` : ''}</div>${o.role ? `<div class="role">${esc(o.role)}</div>` : ''}${mail ? `<div class="small"><a href="${mail}" target="_blank" rel="noopener">Open mail</a> · ${fmtDate(o.first_seen)}</div>` : ''}</td>
+        <td class="first"><div class="co">${esc(o.company)}${o.shortlisted ? `<span class="pill sl">Shortlisted</span>` : ''}</div>${o.role ? `<div class="role">${esc(o.role)}</div>` : ''}${mail ? `<div class="small"><a href="${mail}" target="_blank" rel="noopener">Open mail</a></div>` : ''}</td>
         <td data-label="Stipend">${val(o.stipend)}</td>
         <td data-label="PPO / CTC">${val(o.ppo_ctc)}</td>
         <td data-label="Location">${val(o.location)}</td>
         <td data-label="Eligible"><div><span class="pill ${esc(o.eligible)}">${label[o.eligible] || 'Check'}</span>${(o.reasons||[]).length ? `<div class="why">${o.reasons.map(esc).join('<br>')}</div>` : ''}</div></td>
         <td data-label="Where to apply"><div>${val(o.apply_via)}${link ? `<div><a href="${link}" target="_blank" rel="noopener">Career page ↗</a></div>` : ''}</div></td>
-        <td data-label="Deadline">${val(o.deadline)}</td></tr>`;
+        <td data-label="Deadline">${val(o.deadline)}</td>
+        <td data-label="Received">${fmtDate(received(o))}</td></tr>`;
     }).join('')}</tbody></table>` : `<div class="empty">${opps.length ? 'No companies match this filter.' : 'No companies yet. New placement mails appear here within a few minutes.'}</div>`;
     document.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => {
       sortDir = sortKey === th.dataset.k ? -sortDir : 1; sortKey = th.dataset.k; render();
