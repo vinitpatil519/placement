@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:48:57.123Z",
+ "updated_at": "2026-12-08T20:52:04.018Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1246,6 +1246,87 @@
    ],
    "updated": "2026-12-04T12:11:18.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a240f83f29e4196"
+  },
+  {
+   "key": "novushitechroboticssystemz|graduateengineertraineenpdcse",
+   "first_seen": "2026-12-05T06:41:27.000Z",
+   "company": "Novus Hi-Tech Robotics Systemz Pvt. Ltd.",
+   "role": "Graduate Engineer Trainee – NPD (CSE)",
+   "stipend": "₹25,000",
+   "ppo_ctc": "8 LPA",
+   "location": "Gurugram, Haryana",
+   "apply_link": "http://www.novushitech.com/",
+   "deadline": "07th December 2026 (10 AM)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Computer Science Engineering"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch, No Standing Arrears"
+   ],
+   "updated": "2026-12-05T06:41:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a244ef320851d35"
+  },
+  {
+   "key": "novushitechroboticssystemz|graduateengineertrainee",
+   "first_seen": "2026-12-05T06:41:27.000Z",
+   "company": "Novus Hi-Tech Robotics Systemz Pvt. Ltd.",
+   "role": "Graduate Engineer Trainee – Solutions",
+   "stipend": "₹25,000",
+   "ppo_ctc": "8 LPA",
+   "location": "Gurugram, Haryana",
+   "apply_link": "http://www.novushitech.com/",
+   "deadline": "07th December 2026 (10 AM)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Mechanical Engineering",
+    "Electrical Engineering"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Mechanical Engineering, Electrical Engineering)",
+    "2027 Batch, No Standing Arrears"
+   ],
+   "updated": "2026-12-05T06:41:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a244ef320851d35"
+  },
+  {
+   "key": "novushitechroboticssystemz|graduateengineertraineenpdelectrical",
+   "first_seen": "2026-12-05T06:41:27.000Z",
+   "company": "Novus Hi-Tech Robotics Systemz Pvt. Ltd.",
+   "role": "Graduate Engineer Trainee – NPD (Electrical)",
+   "stipend": "₹25,000",
+   "ppo_ctc": "8 LPA",
+   "location": "Gurugram, Haryana",
+   "apply_link": "http://www.novushitech.com/",
+   "deadline": "07th December 2026 (10 AM)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Electrical Engineering"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Electrical Engineering)",
+    "2027 Batch, No Standing Arrears"
+   ],
+   "updated": "2026-12-05T06:41:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a244ef320851d35"
   }
  ],
  "shortlists": []
