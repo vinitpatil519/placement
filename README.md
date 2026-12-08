@@ -35,7 +35,7 @@ A new mail shows on the site within about 2–3 minutes: up to 1 minute for the 
    - Open *Project Settings* (gear icon) → *Script Properties* and add:
      - `GITHUB_TOKEN` = the token from step 1
      - `GEMINI_API_KEY` = the Gemini key from step 2, **or** `ANTHROPIC_API_KEY` = the Claude key. If both are set, Gemini is used.
-     - optional: `GEMINI_MODEL` (default `gemini-flash-latest`) or `MODEL` for Claude (default `claude-opus-5-5`; `claude-haiku-5-5` is much cheaper)
+     - optional: `GEMINI_MODEL` (default `gemini-flash-lite-latest`) or `MODEL` for Claude (default `claude-opus-5-5`; `claude-haiku-5-5` is much cheaper)
    - Back in the editor, select the `setup` function and click *Run*. Approve the Gmail and external request permissions.
 
 `setup` installs the 1-minute trigger and scans the last 30 days of mail. Later runs only look at new mail.
