@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:45:40.919Z",
+ "updated_at": "2026-12-08T19:54:27.707Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -583,6 +583,34 @@
    ],
    "updated": "2026-12-02T04:37:38.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2350b0d4cb7846"
+  },
+  {
+   "key": "pioneerwinconenergysystems|",
+   "first_seen": "2026-12-02T09:35:03.000Z",
+   "company": "Pioneer wincon Energy systems Private Limited",
+   "stipend": "20000",
+   "ppo_ctc": "4.5 LPA",
+   "location": "Chennai",
+   "apply_link": "http://www.xfactor.energy",
+   "deadline": "3rd December 2026 (4.00 pm)",
+   "min_cgpa": 7,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech Mech",
+    "EEE",
+    "civil Engineering"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (B.Tech Mech, EEE, civil Engineering)",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-02T09:35:03.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2361c39fd1377e"
   }
  ],
  "shortlists": []
