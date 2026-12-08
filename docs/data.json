@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:30:14.076Z",
+ "updated_at": "2026-12-08T20:34:12.065Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -905,6 +905,51 @@
    ],
    "updated": "2026-12-03T12:31:09.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a23be2cf6892c78"
+  },
+  {
+   "key": "ninjacart|businessanalyst",
+   "first_seen": "2026-12-04T04:04:13.000Z",
+   "company": "Ninjacart",
+   "role": "Business Analyst",
+   "stipend": "25K/month",
+   "ppo_ctc": "5.5LPA",
+   "location": "Bangalore",
+   "deadline": "5 pm today",
+   "other_criteria": "2027 Batch - Unplaced students",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "2027 Batch - Unplaced students"
+   ],
+   "updated": "2026-12-04T04:04:13.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23f3a5ebd3bba6"
+  },
+  {
+   "key": "sparrowriskmanagement|",
+   "first_seen": "2026-12-04T04:17:34.000Z",
+   "company": "Sparrow Risk Management Pvt. Ltd.",
+   "stipend": "25000 per month",
+   "ppo_ctc": "6,50,000 LPA",
+   "location": "Gurugram",
+   "apply_link": "sparrowrms.in",
+   "deadline": "5-12-2026 (9.00 am)",
+   "min_cgpa": 7.5,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech (EEE & Mech related courses )"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (B.Tech (EEE & Mech related courses ))",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-04T04:17:34.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23f412be90924c"
   }
  ],
  "shortlists": []
