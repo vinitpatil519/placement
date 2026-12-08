@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:17:25.052Z",
+ "updated_at": "2026-12-08T19:20:37.105Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -226,6 +226,37 @@
    ],
    "updated": "2026-11-30T10:52:48.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a22c16f5dad6634"
+  },
+  {
+   "key": "molecularconnections|interncumpostconfirmationjobopening",
+   "first_seen": "2026-11-30T11:24:46.000Z",
+   "company": "Molecular Connections Pvt Ltd",
+   "role": "Intern Cum Post confirmation job opening",
+   "stipend": "16,500",
+   "ppo_ctc": "300000",
+   "location": "Bangalore",
+   "apply_link": "https://molecularconnections.com/",
+   "deadline": "1 Dec 2026 (02.00 pm)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, UG (for PGs) 60% or 6.0 CGPA, Final years, Total commitment of work: 18 month (6 month internship + 12 month post confirmation)",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "M.Sc. Biotechnology & related Courses",
+    "M.Sc Chemistry",
+    "MSC Biotech",
+    "Biochemistry",
+    "Genetics"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (M.Sc. Biotechnology & related Courses, M.Sc Chemistry, MSC Biotech, Biochemistry, Genetics)",
+    "2027 Batch, UG (for PGs) 60% or 6.0 CGPA, Final years, Total commitment of work: 18 month (6 month internship + 12 month post confirmation)"
+   ],
+   "updated": "2026-11-30T11:24:46.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a22c3438b067848"
   }
  ],
  "shortlists": []
