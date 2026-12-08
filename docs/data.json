@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:30:04.282Z",
+ "updated_at": "2026-12-08T19:33:03.838Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -384,6 +384,61 @@
    ],
    "updated": "2026-12-01T06:59:40.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a23067eb66b6498"
+  },
+  {
+   "key": "aumyaaconsultingservices|engineer",
+   "first_seen": "2026-12-01T10:02:35.000Z",
+   "company": "Aumyaa Consulting Services LLP",
+   "role": "Engineer",
+   "stipend": "20,000 pm",
+   "ppo_ctc": "6 lakhs",
+   "location": "Noida and Work from Home",
+   "apply_link": "https://www.aumyaa.com/",
+   "deadline": "02.12.2026 (10:00 am)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "ALL B. Tech Branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (ALL B. Tech Branches)",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-01T10:02:35.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2310f4c5302873"
+  },
+  {
+   "key": "jioplatforms|softwaredevelopmentengineerget",
+   "first_seen": "2026-12-01T10:32:18.000Z",
+   "company": "Jio Platforms Limited",
+   "role": "Software Development Engineer (GET)",
+   "ppo_ctc": "7.5 LPA",
+   "location": "Navi Mumbai",
+   "apply_link": "https://forms.gle/N7g1d4BKJrCcadGH9",
+   "deadline": "02-12-2026 10am",
+   "min_cgpa": 6.5,
+   "min_10th": 61.75,
+   "min_12th": 61.75,
+   "arrears_allowed": 0,
+   "other_criteria": "Indian citizens only. No active academic backlogs. Minimum CGPA/academic performance of 6.5 or equivalent in Class X, Class XII, and the qualifying engineering programme.",
+   "apply_via": "Other / see mail",
+   "branches": [
+    "Computer Science",
+    "Information Technology",
+    "Computer Science & Engineering and specialization branches",
+    "5yr integrated cse branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Indian citizens only. No active academic backlogs. Minimum CGPA/academic performance of 6.5 or equivalent in Class X, Class XII, and the qualifying engineering programme."
+   ],
+   "updated": "2026-12-01T10:32:18.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a231294e43c6cbf"
   }
  ],
  "shortlists": []
