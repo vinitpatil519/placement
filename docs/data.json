@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:33:03.838Z",
+ "updated_at": "2026-12-08T19:35:24.608Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -439,6 +439,58 @@
    ],
    "updated": "2026-12-01T10:32:18.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a231294e43c6cbf"
+  },
+  {
+   "key": "mercari|internbackendengineermlengineer",
+   "first_seen": "2026-12-01T11:43:31.000Z",
+   "company": "Mercari India",
+   "role": "Intern (Backend Engineer / ML Engineer)",
+   "stipend": "₹50,000",
+   "ppo_ctc": "15.72 LPA + 1 LPA relocation bonus",
+   "location": "Bengaluru",
+   "deadline": "2nd December 2026 (5:00 PM)",
+   "min_cgpa": 7,
+   "min_10th": 66.5,
+   "min_12th": 66.5,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Graduates of B.Tech CSE/IT related branches. No Standing Arrears.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "CSE",
+    "IT",
+    "All B. Tech (CSE/IT) related branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Graduates of B.Tech CSE/IT related branches. No Standing Arrears."
+   ],
+   "updated": "2026-12-01T11:43:31.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2316a4706f78d7"
+  },
+  {
+   "key": "winwirepartofnttdata|intern",
+   "first_seen": "2026-12-01T11:53:39.000Z",
+   "company": "WinWire (Part of NTT DATA)",
+   "role": "Intern",
+   "stipend": "₹25,000 per month (Offshore) / ₹35,000 per month (Onshore)",
+   "ppo_ctc": "6 LPA (Offshore) / 7.5 LPA (Onshore)",
+   "deadline": "10 am tomorrow",
+   "min_10th": 75,
+   "min_12th": 75,
+   "other_criteria": "Passing year must be 2027; Minimum 75% throughout academics; Inclination toward Talent Acquisition",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MBA (HR)",
+    "MBA"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 75%",
+    "Branch not listed (MBA (HR), MBA)",
+    "Passing year must be 2027; Minimum 75% throughout academics; Inclination toward Talent Acquisition"
+   ],
+   "updated": "2026-12-01T11:53:39.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23174fcead8a84"
   }
  ],
  "shortlists": []
