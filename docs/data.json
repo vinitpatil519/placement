@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:34:12.065Z",
+ "updated_at": "2026-12-08T20:35:03.662Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -885,11 +885,13 @@
    "min_10th": 70,
    "min_12th": 70,
    "arrears_allowed": 0,
-   "other_criteria": "Batch: 2027 Batch. Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses.",
+   "other_criteria": "Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses.",
    "apply_via": "NeoPAT + company careers page",
    "branches": [
     "Industrial Engineering",
-    "Other (Fire & Safety, IT, Sustainability)",
+    "Fire & Safety",
+    "IT",
+    "Sustainability",
     "Ceramics",
     "Chemical",
     "Mining",
@@ -900,10 +902,10 @@
    ],
    "eligible": "no",
    "reasons": [
-    "Branch not listed (Industrial Engineering, Other (Fire & Safety, IT, Sustainability), Ceramics, Chemical, Mining, Electronics & Instr., Electrical, Metallurgical, Mechanical)",
-    "Batch: 2027 Batch. Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses."
+    "Branch not listed (Industrial Engineering, Fire & Safety, IT, Sustainability, Ceramics, Chemical, Mining, Electronics & Instr., Electrical, Metallurgical, Mechanical)",
+    "Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses."
    ],
-   "updated": "2026-12-03T12:31:09.000Z",
+   "updated": "2026-12-04T05:17:26.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a23be2cf6892c78"
   },
   {
@@ -915,15 +917,17 @@
    "ppo_ctc": "5.5LPA",
    "location": "Bangalore",
    "deadline": "5 pm today",
-   "other_criteria": "2027 Batch - Unplaced students",
+   "other_criteria": "Unplaced students",
    "apply_via": "NeoPAT only",
-   "eligible": "check",
+   "eligible": "yes",
    "reasons": [
-    "No criteria found in mail",
-    "2027 Batch - Unplaced students"
+    "Unplaced students"
    ],
-   "updated": "2026-12-04T04:04:13.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a23f3a5ebd3bba6"
+   "updated": "2026-12-04T04:57:09.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23f6ac575c151a",
+   "branches": [
+    "All B.Tech"
+   ]
   },
   {
    "key": "sparrowriskmanagement|",
