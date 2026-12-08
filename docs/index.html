@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d0f12">
+<meta name="robots" content="noindex,nofollow">
+<title>Placement Tracker</title>
+<style>
+:root{
+  --bg:#0d0f12;--panel:#15181d;--panel2:#1b1f26;--line:#262b33;--text:#e8eaed;--muted:#8b929c;
+  --accent:#7cc4ff;--green:#3ecf8e;--green-bg:#12301f;--red:#ff6b6b;--red-bg:#3a1618;--amber:#f5c451;--amber-bg:#352a10;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1300px;margin:auto;padding:24px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+h1{margin:0;font-size:1.6rem;letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:.85rem;margin-top:4px}
+.live{display:inline-flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 #3ecf8e88;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 7px #3ecf8e00}100%{box-shadow:0 0 0 0 #3ecf8e00}}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.78rem;color:#c3c8cf}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:1.5rem}
+.stat span{color:var(--muted);font-size:.8rem}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.tabs{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:3px}
+.tab{background:none;border:0;color:var(--muted);padding:7px 14px;border-radius:7px;font:inherit;cursor:pointer}
+.tab.on{background:var(--panel2);color:var(--text);font-weight:600}
+.count{background:#2a3038;border-radius:999px;padding:0 7px;font-size:.75rem;margin-left:4px}
+input[type=search]{flex:1;min-width:160px;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:9px 12px;font:inherit}
+.switch{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;color:#c3c8cf;font-size:.9rem}
+.switch input{display:none}
+.track{width:38px;height:22px;background:#2a3038;border-radius:999px;position:relative;transition:.2s}
+.track::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#aab1bb;transition:.2s}
+.switch input:checked+.track{background:var(--green)}
+.switch input:checked+.track::after{left:19px;background:#fff}
+.tablewrap{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:var(--panel2);padding:10px 14px;cursor:pointer;white-space:nowrap}
+td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top;font-size:.9rem}
+tr:hover td{background:#181c22}
+.co{font-weight:650}
+.role,.small{color:var(--muted);font-size:.8rem}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:600;font-size:.8rem;white-space:nowrap}
+.yes{background:var(--green-bg);color:var(--green)}
+.no{background:var(--red-bg);color:var(--red)}
+.check{background:var(--amber-bg);color:var(--amber)}
+.sl{background:#132a40;color:var(--accent);margin-left:6px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.why{color:var(--muted);font-size:.78rem;margin-top:4px}
+.empty{padding:50px 20px;text-align:center;color:var(--muted)}
+footer{color:var(--muted);font-size:.78rem;margin-top:16px}
+.dash{color:#5a616b}
+@media (max-width:760px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{border-top:1px solid var(--line);padding:12px 14px}
+  tr:first-child{border-top:0}
+  td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:12px;text-align:right}
+  td::before{content:attr(data-label);color:var(--muted);font-size:.78rem;text-align:left;flex-shrink:0}
+  td.first{display:block;text-align:left;margin-bottom:4px}
+  td.first::before{content:none}
+  .bar{flex-direction:column;align-items:stretch}
+  .tabs{justify-content:stretch}.tab{flex:1}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Placement Tracker</h1>
+      <div class="sub"><span class="live"><span class="dot"></span>Live from college inbox</span> · <span id="updated">loading…</span></div>
+    </div>
+    <div class="chips">
+      <span class="chip">B.Tech CSE</span><span class="chip">CGPA 8.4</span><span class="chip">No arrears</span>
+      <span class="chip">12th 72%</span><span class="chip">10th 93%</span>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b id="sTotal">–</b><span>Companies</span></div>
+    <div class="stat"><b id="sYes" style="color:var(--green)">–</b><span>Eligible</span></div>
+    <div class="stat"><b id="sNo" style="color:var(--red)">–</b><span>Not eligible</span></div>
+    <div class="stat"><b id="sSl" style="color:var(--accent)">–</b><span>Shortlisted</span></div>
+  </div>
+
+  <div class="bar">
+    <div class="tabs">
+      <button class="tab on" data-tab="opps">Companies<span class="count" id="cOpps">0</span></button>
+      <button class="tab" data-tab="sl">Shortlisted<span class="count" id="cSl">0</span></button>
+    </div>
+    <input type="search" id="q" placeholder="Search company, role, location…">
+    <label class="switch" id="eligWrap"><input type="checkbox" id="elig"><span class="track"></span>Eligible only</label>
+  </div>
+
+  <div class="tablewrap" id="view"></div>
+  <footer>Eligibility is computed automatically from the criteria in each mail. "Check" means the mail had no clear criteria — open the mail. Always confirm before applying.</footer>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+let data = { opportunities: [], shortlists: [] };
+let tab = 'opps', sortKey = 'first_seen', sortDir = -1;
+$('#elig').checked = localStorage.getItem('eligOnly') === '1';
+
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dash = '<span class="dash">—</span>';
+const val = v => (v === null || v === undefined || v === '') ? dash : esc(v);
+const safeUrl = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
+const fmtDate = d => d ? new Date(d).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+const label = { yes: 'Yes', no: 'No', check: 'Check' };
+
+function render() {
+  const q = $('#q').value.trim().toLowerCase();
+  const opps = data.opportunities, sls = data.shortlists;
+  $('#sTotal').textContent = opps.length;
+  $('#sYes').textContent = opps.filter(o => o.eligible === 'yes').length;
+  $('#sNo').textContent = opps.filter(o => o.eligible === 'no').length;
+  $('#sSl').textContent = sls.length;
+  $('#cOpps').textContent = opps.length;
+  $('#cSl').textContent = sls.length;
+  $('#eligWrap').style.visibility = tab === 'opps' ? 'visible' : 'hidden';
+  const match = o => !q || [o.company, o.role, o.location, o.round, o.subject].some(x => (x || '').toLowerCase().includes(q));
+
+  if (tab === 'opps') {
+    let rows = opps.filter(match);
+    if ($('#elig').checked) rows = rows.filter(o => o.eligible === 'yes');
+    rows.sort((a, b) => String(a[sortKey] ?? '').localeCompare(String(b[sortKey] ?? ''), undefined, { numeric: true }) * sortDir);
+    const head = [['company','Company'],['stipend','Stipend'],['ppo_ctc','PPO / CTC'],['location','Location'],['eligible','Eligible'],['apply_via','Where to apply'],['deadline','Deadline']];
+    $('#view').innerHTML = rows.length ? `<table><thead><tr>${head.map(([k,t]) => `<th data-k="${k}">${t}${sortKey===k?(sortDir>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead><tbody>${rows.map(o => {
+      const link = safeUrl(o.apply_link), mail = safeUrl(o.mail_link);
+      return `<tr>
+        <td class="first"><div class="co">${esc(o.company)}${o.shortlisted ? `<span class="pill sl">Shortlisted</span>` : ''}</div>${o.role ? `<div class="role">${esc(o.role)}</div>` : ''}${mail ? `<div class="small"><a href="${mail}" target="_blank" rel="noopener">Open mail</a> · ${fmtDate(o.first_seen)}</div>` : ''}</td>
+        <td data-label="Stipend">${val(o.stipend)}</td>
+        <td data-label="PPO / CTC">${val(o.ppo_ctc)}</td>
+        <td data-label="Location">${val(o.location)}</td>
+        <td data-label="Eligible"><div><span class="pill ${esc(o.eligible)}">${label[o.eligible] || 'Check'}</span>${(o.reasons||[]).length ? `<div class="why">${o.reasons.map(esc).join('<br>')}</div>` : ''}</div></td>
+        <td data-label="Where to apply"><div>${val(o.apply_via)}${link ? `<div><a href="${link}" target="_blank" rel="noopener">Career page ↗</a></div>` : ''}</div></td>
+        <td data-label="Deadline">${val(o.deadline)}</td></tr>`;
+    }).join('')}</tbody></table>` : `<div class="empty">${opps.length ? 'No companies match this filter.' : 'No companies yet. New placement mails appear here within a few minutes.'}</div>`;
+    document.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => {
+      sortDir = sortKey === th.dataset.k ? -sortDir : 1; sortKey = th.dataset.k; render();
+    });
+  } else {
+    const rows = sls.filter(match).sort((a, b) => (b.received || '').localeCompare(a.received || ''));
+    $('#view').innerHTML = rows.length ? `<table><thead><tr><th>Company</th><th>Round</th><th>Found in</th><th>Received</th></tr></thead><tbody>${rows.map(s => {
+      const mail = safeUrl(s.mail_link);
+      return `<tr>
+        <td class="first"><div class="co">${esc(s.company)} <span class="pill yes">Shortlisted</span></div><div class="role">${esc(s.subject)}</div>${mail ? `<div class="small"><a href="${mail}" target="_blank" rel="noopener">Open mail</a></div>` : ''}</td>
+        <td data-label="Round">${val(s.round)}</td>
+        <td data-label="Found in">${val(s.found_in)}</td>
+        <td data-label="Received">${fmtDate(s.received)}</td></tr>`;
+    }).join('')}</tbody></table>` : `<div class="empty">Your NeoID has not appeared in any shortlist yet.</div>`;
+  }
+}
+
+async function load() {
+  try {
+    const r = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json();
+    data.opportunities ||= []; data.shortlists ||= [];
+    $('#updated').textContent = data.updated_at ? 'updated ' + fmtDate(data.updated_at) : 'waiting for first mail';
+    render();
+  } catch (e) {
+    $('#updated').textContent = 'could not load data (' + e.message + ')';
+  }
+}
+
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === b));
+  tab = b.dataset.tab; render();
+});
+$('#q').oninput = render;
+$('#elig').onchange = () => { localStorage.setItem('eligOnly', $('#elig').checked ? '1' : '0'); render(); };
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
