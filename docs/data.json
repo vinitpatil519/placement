@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:25:34.703Z",
+ "updated_at": "2026-12-08T19:27:57.073Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -283,6 +283,88 @@
    ],
    "updated": "2026-12-01T05:28:06.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a23013f74af443d"
+  },
+  {
+   "key": "ericsson|internshipfte",
+   "first_seen": "2026-12-01T06:06:13.000Z",
+   "company": "Ericsson",
+   "role": "Internship + FTE",
+   "stipend": "INR 35000/ month",
+   "ppo_ctc": "B.Tech- 12 LPA (one time joining bonus during FTE conversion INR 150000), M.Tech-11.5 LPA (one time joining bonus during FTE conversion INR 150000)",
+   "location": "Bangalore",
+   "apply_link": "www.ericsson.com",
+   "deadline": "02nd December 2026 (10.00 am)",
+   "min_cgpa": 8,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
+   "arrears_allowed": 0,
+   "other_criteria": "Batch: 2027",
+   "apply_via": "NeoPAT + company careers page",
+   "branches": [
+    "B. Tech ( ECE ) related branches only",
+    "M.Tech ( ECE ) related branches only"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (B. Tech ( ECE ) related branches only, M.Tech ( ECE ) related branches only)",
+    "Batch: 2027"
+   ],
+   "updated": "2026-12-01T06:06:13.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23036e4fef6c1a"
+  },
+  {
+   "key": "dishahabitat|growthconsultantsales",
+   "first_seen": "2026-12-01T06:46:27.000Z",
+   "company": "Disha Habitat",
+   "role": "Growth Consultant - Sales",
+   "ppo_ctc": "INR 4.2 LPA + Unlimited Incentives",
+   "location": "Bengaluru",
+   "deadline": "4 pm today",
+   "other_criteria": "2027 Batch MBA",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "2027 Batch MBA"
+   ],
+   "updated": "2026-12-01T06:46:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2305bbf3b9bf81"
+  },
+  {
+   "key": "dishahabitat|crmexecutive",
+   "first_seen": "2026-12-01T06:46:27.000Z",
+   "company": "Disha Habitat",
+   "role": "CRM Executive",
+   "ppo_ctc": "INR 4 LPA + Performance Bonus",
+   "location": "Bengaluru",
+   "deadline": "4 pm today",
+   "other_criteria": "2027 Batch MBA",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "2027 Batch MBA"
+   ],
+   "updated": "2026-12-01T06:46:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2305bbf3b9bf81"
+  },
+  {
+   "key": "dishahabitat|presalesexecutive",
+   "first_seen": "2026-12-01T06:46:27.000Z",
+   "company": "Disha Habitat",
+   "role": "Presales Executive",
+   "ppo_ctc": "INR 4 LPA + Performance Bonus",
+   "location": "Bengaluru",
+   "deadline": "4 pm today",
+   "other_criteria": "2027 Batch MBA",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "2027 Batch MBA"
+   ],
+   "updated": "2026-12-01T06:46:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2305bbf3b9bf81"
   }
  ],
  "shortlists": []
