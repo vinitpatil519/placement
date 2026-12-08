@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:16:26.082Z",
+ "updated_at": "2026-12-08T20:30:14.076Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -875,6 +875,36 @@
    ],
    "updated": "2026-12-03T06:56:04.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a23aabdbaa1b058"
+  },
+  {
+   "key": "jindalsteel|",
+   "first_seen": "2026-12-03T12:31:09.000Z",
+   "company": "Jindal Steel",
+   "ppo_ctc": "10 LPA + 2 Lakhs Joining Bonus",
+   "deadline": "04-12-2026 11am",
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "Batch: 2027 Batch. Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses.",
+   "apply_via": "NeoPAT + company careers page",
+   "branches": [
+    "Industrial Engineering",
+    "Other (Fire & Safety, IT, Sustainability)",
+    "Ceramics",
+    "Chemical",
+    "Mining",
+    "Electronics & Instr.",
+    "Electrical",
+    "Metallurgical",
+    "Mechanical"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Industrial Engineering, Other (Fire & Safety, IT, Sustainability), Ceramics, Chemical, Mining, Electronics & Instr., Electrical, Metallurgical, Mechanical)",
+    "Batch: 2027 Batch. Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses."
+   ],
+   "updated": "2026-12-03T12:31:09.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23be2cf6892c78"
   }
  ],
  "shortlists": []
