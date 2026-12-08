@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:15:03.179Z",
+ "updated_at": "2026-12-08T19:17:25.052Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -151,6 +151,81 @@
    ],
    "updated": "2026-11-30T07:46:09.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a22b6bf06de2ca2"
+  },
+  {
+   "key": "joulestowatts|enterprisecontextarchitectecaenterprisecontextintern",
+   "first_seen": "2026-11-30T10:34:42.000Z",
+   "company": "Joulestowatts",
+   "role": "Enterprise Context Architect (ECA) / Enterprise Context Intern",
+   "stipend": "Rs 25,000 a month + expenses on actuals",
+   "location": "Bangalore",
+   "deadline": "01-12-2026 10 AM",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "other_criteria": "2027 batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "CSE & specialization"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 batch"
+   ],
+   "updated": "2026-11-30T10:34:42.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a22c0516e0d48a4"
+  },
+  {
+   "key": "xeno|implementationintern",
+   "first_seen": "2026-11-30T10:34:43.000Z",
+   "company": "Xeno",
+   "role": "Implementation Intern",
+   "stipend": "₹20,000 per month",
+   "ppo_ctc": "6 LPA fixed + 1 lakh ESOPs",
+   "location": "Remote",
+   "apply_link": "https://forms.gle/vNawLMnHT3w11zHV9",
+   "deadline": "12 PM on Thursday, 3rd December 2026",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "B.Tech 2027 batch, currently in final year",
+   "apply_via": "Other / see mail",
+   "branches": [
+    "B.Tech (CS / IT related only)"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "B.Tech 2027 batch, currently in final year"
+   ],
+   "updated": "2026-11-30T10:34:43.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a22c07046d8d086"
+  },
+  {
+   "key": "lifesciencesconsultants|researchanalyst",
+   "first_seen": "2026-11-30T10:52:48.000Z",
+   "company": "LifeSciences Consultants",
+   "role": "Research Analyst",
+   "ppo_ctc": "10,000 USD",
+   "location": "Empire Tower, Airoli, Navi Mumbai",
+   "deadline": "2 pm tomorrow",
+   "other_criteria": "GMAT score of 750/800 or equivalent standardized test score (if already given). Batch: 2027",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "M.Tech Biotechnology",
+    "B.Tech. Biotechnology",
+    "B.Tech in (Bioengineering)",
+    "M.Sc., [5 year Integrated] Biotechnology",
+    "M.Sc., Biomedical Genetics",
+    "M.Sc., Biotechnology"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (M.Tech Biotechnology, B.Tech. Biotechnology, B.Tech in (Bioengineering), M.Sc., [5 year Integrated] Biotechnology, M.Sc., Biomedical Genetics, M.Sc., Biotechnology)",
+    "GMAT score of 750/800 or equivalent standardized test score (if already given). Batch: 2027"
+   ],
+   "updated": "2026-11-30T10:52:48.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a22c16f5dad6634"
   }
  ],
  "shortlists": []
