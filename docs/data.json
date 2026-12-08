@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:41:11.213Z",
+ "updated_at": "2026-12-08T20:42:35.054Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1049,6 +1049,89 @@
    ],
    "updated": "2026-12-04T06:59:52.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a23fd9a48852f79"
+  },
+  {
+   "key": "xponentai|dataengineer",
+   "first_seen": "2026-12-04T08:25:22.000Z",
+   "company": "xponent.ai",
+   "role": "Data Engineer",
+   "stipend": "₹25,000 per month",
+   "ppo_ctc": "₹5,00,000 per annum",
+   "location": "Fully remote (Work From Home) / Chennai",
+   "deadline": "05-12-2026 (9.00 am)",
+   "other_criteria": "Final-semester students available to intern as part of their course completion. 2027 Batch.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "CSE",
+    "IT",
+    "Data Science",
+    "AI & ML",
+    "related branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Final-semester students available to intern as part of their course completion. 2027 Batch."
+   ],
+   "updated": "2026-12-04T08:25:22.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24023f3b1d4351"
+  },
+  {
+   "key": "emotorad|associatedataresearch",
+   "first_seen": "2026-12-04T09:09:23.000Z",
+   "company": "EMotorad",
+   "role": "Associate - Data & Research",
+   "stipend": "30000 per month",
+   "ppo_ctc": "8 LPA",
+   "location": "Pune",
+   "deadline": "07th Dec 2026 (9.00 am)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "Freshers only. % in X and XII - 60% or 6.0 CGPA. in Pursuing Degree - 60% or 6.0 CGPA. No Standing Arrears.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "CSE",
+    "IT",
+    "ECE",
+    "EEE",
+    "MECH"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Freshers only. % in X and XII - 60% or 6.0 CGPA. in Pursuing Degree - 60% or 6.0 CGPA. No Standing Arrears."
+   ],
+   "updated": "2026-12-04T09:09:23.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24051acaa4a67a"
+  },
+  {
+   "key": "emotorad|associatecontentbrandmarketing",
+   "first_seen": "2026-12-04T09:09:23.000Z",
+   "company": "EMotorad",
+   "role": "Associate - Content & Brand Marketing",
+   "stipend": "30000 per month",
+   "ppo_ctc": "8 LPA",
+   "location": "Pune",
+   "deadline": "07th Dec 2026 (9.00 am)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "Freshers only. % in X and XII - 60% or 6.0 CGPA. in Pursuing Degree - 60% or 6.0 CGPA. No Standing Arrears. Students must share samples of their existing writing in the Additional Information section of the NEO PAT portal.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "CSE",
+    "IT",
+    "ECE",
+    "EEE",
+    "MECH"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Freshers only. % in X and XII - 60% or 6.0 CGPA. in Pursuing Degree - 60% or 6.0 CGPA. No Standing Arrears. Students must share samples of their existing writing in the Additional Information section of the NEO PAT portal."
+   ],
+   "updated": "2026-12-04T09:09:23.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24051acaa4a67a"
   }
  ],
  "shortlists": []
