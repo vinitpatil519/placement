@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:03:16.553Z",
+ "updated_at": "2026-12-08T21:06:17.048Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1457,6 +1457,31 @@
    ],
    "updated": "2026-12-07T12:12:00.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2506a54c2992f6"
+  },
+  {
+   "key": "lyricai|softwareengineerintern",
+   "first_seen": "2026-12-07T12:08:08.000Z",
+   "company": "Lyric.ai",
+   "role": "Software Engineer Intern",
+   "stipend": "75000",
+   "location": "Hyderabed",
+   "apply_link": "http://www.lyric.ai/",
+   "deadline": "08th December 2026 (12 PM)",
+   "min_cgpa": 7,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech (CSE/IT) related branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch"
+   ],
+   "updated": "2026-12-07T12:08:08.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a25066ec37cc634"
   }
  ],
  "shortlists": []
