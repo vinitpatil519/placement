@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:59:54.904Z",
+ "updated_at": "2026-12-08T20:05:34.111Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -731,6 +731,37 @@
    ],
    "updated": "2026-12-02T11:04:14.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2366e261f6f0aa"
+  },
+  {
+   "key": "qsc|rdengineerquality",
+   "first_seen": "2026-12-02T13:00:34.000Z",
+   "company": "QSC",
+   "role": "R&D Engineer – Quality",
+   "stipend": "30000 per month",
+   "ppo_ctc": "10 LPA (If converted)",
+   "location": "Bengaluru",
+   "apply_link": "www.qsc.com",
+   "deadline": "3-12-2026 (4.00 pm)",
+   "min_cgpa": 9,
+   "min_10th": 85,
+   "min_12th": 85,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech in CSE",
+    "IT",
+    "EEE",
+    "ECE(related branches)"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "CGPA 8.4 < 9",
+    "12th 72% < 85%",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-02T13:00:34.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a236d339110c5c7"
   }
  ],
  "shortlists": []
