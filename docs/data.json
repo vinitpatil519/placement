@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:20:17.195Z",
+ "updated_at": "2026-12-08T21:22:23.745Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1714,6 +1714,33 @@
    ],
    "updated": "2026-12-08T12:54:26.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a255b9dfeb12f39"
+  },
+  {
+   "key": "iskpro|internbusinessdevelopment",
+   "first_seen": "2026-12-08T13:02:31.000Z",
+   "company": "ISKPRO Private Limited",
+   "role": "Intern - Business Development",
+   "stipend": "15000-20000",
+   "ppo_ctc": "5.5 LPA",
+   "location": "Noida",
+   "apply_link": "https://www.iskpro.com/",
+   "deadline": "09-12-2026 (10.00 am)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MBA"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (MBA)",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-08T13:02:31.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a255c0a4fae5f60"
   }
  ],
  "shortlists": []
