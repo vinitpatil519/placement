@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:58:50.213Z",
+ "updated_at": "2026-12-08T20:59:45.939Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1383,6 +1383,58 @@
    ],
    "updated": "2026-12-07T05:58:34.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a24f1092c84f57d"
+  },
+  {
+   "key": "abinbevgcc|techintern",
+   "first_seen": "2026-12-07T04:49:44.000Z",
+   "company": "AB InBev GCC",
+   "role": "Tech Intern",
+   "stipend": "40000",
+   "ppo_ctc": "12,11,564 (If converted)",
+   "location": "Bangalore",
+   "apply_link": "www.ab-inbev.com",
+   "deadline": "8-12-2026 (9.00am)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "final-year B.Tech/BE students",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "final-year B.Tech/BE students"
+   ],
+   "updated": "2026-12-07T04:49:44.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24ed18203ca914"
+  },
+  {
+   "key": "virtusa|",
+   "first_seen": "2026-12-07T08:36:31.000Z",
+   "company": "Virtusa",
+   "ppo_ctc": "Regular coders – 5 LPA, Power coders - 6.5 LPA",
+   "apply_link": "www.virtusa.com",
+   "deadline": "8th December 2026 10.00 am",
+   "min_cgpa": 6.5,
+   "min_10th": 61.75,
+   "min_12th": 61.75,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, 65% aggregate across 10th, 12th and degree, No active backlogs",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech (CS / IT related only)",
+    "BE",
+    "BTech- IT",
+    "CSE & Computer science related branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch, 65% aggregate across 10th, 12th and degree, No active backlogs"
+   ],
+   "updated": "2026-12-07T08:36:31.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24fa745b22850a"
   }
  ],
  "shortlists": []
