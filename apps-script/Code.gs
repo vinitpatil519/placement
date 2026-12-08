@@ -4,11 +4,11 @@
  * Runs inside your college Google account every minute:
  *   1. Finds new inbox mails.
  *   2. Checks the mail body and any .xlsx / .csv attachment for your NeoID (shortlists).
- *   3. Asks Claude to extract company details (stipend, PPO CTC, location, criteria, where to apply).
+ *   3. Asks Gemini or Claude to extract company details (stipend, PPO CTC, location, criteria, where to apply).
  *   4. Decides eligibility against your profile below.
  *   5. Commits docs/data.json to GitHub, which GitHub Pages serves to the website.
  *
- * Setup: see README.md. Required Script Properties: GITHUB_TOKEN, ANTHROPIC_API_KEY.
+ * Setup: see README.md. Script Properties: GITHUB_TOKEN plus GEMINI_API_KEY (free) or ANTHROPIC_API_KEY.
  */
 
 // ---------- Your profile ----------
@@ -28,6 +28,7 @@ const REPO = 'vinitpatil519/placement';
 const BRANCH = 'main';
 const DATA_PATH = 'docs/data.json';
 const DEFAULT_MODEL = 'claude-opus-5-5';
+const DEFAULT_GEMINI_MODEL = 'gemini-flash-latest';
 const BACKFILL_DAYS = 30;          // first run looks this far back
 const LIVE_WINDOW_DAYS = 2;        // later runs only look at recent mail
 const MAX_LLM_MAILS_PER_RUN = 6;   // keeps each run well under the 6-minute limit
@@ -45,9 +46,10 @@ const SPREADSHEET_EXT = /\.(xlsx|xlsm|csv)$/i;
 /** Run once by hand after setting Script Properties. Installs the 1-minute trigger. */
 function setup() {
   const props = PropertiesService.getScriptProperties();
-  ['GITHUB_TOKEN', 'ANTHROPIC_API_KEY'].forEach(k => {
-    if (!props.getProperty(k)) throw new Error('Missing Script Property: ' + k);
-  });
+  if (!props.getProperty('GITHUB_TOKEN')) throw new Error('Missing Script Property: GITHUB_TOKEN');
+  if (!props.getProperty('GEMINI_API_KEY') && !props.getProperty('ANTHROPIC_API_KEY')) {
+    throw new Error('Set GEMINI_API_KEY (free) or ANTHROPIC_API_KEY in Script Properties');
+  }
   ScriptApp.getProjectTriggers()
     .filter(t => t.getHandlerFunction() === 'checkInbox')
     .forEach(t => ScriptApp.deleteTrigger(t));
@@ -112,7 +114,7 @@ function run_() {
 
     let info;
     try {
-      info = extractWithClaude_(msg, subject, body, attachments);
+      info = extractDetails_(msg, subject, body, attachments);
     } catch (e) {
       Logger.log('Claude extraction failed for "' + subject + '": ' + e);
       // Retry on the next runs, but give up after 3 failures so one bad mail cannot burn API credit forever.
@@ -285,6 +287,79 @@ const SYSTEM_PROMPT =
   'and extract structured facts. Use only information present in the email and its attachments; use null when a ' +
   'value is not stated. Never guess numbers. Keep money values as written (currency and unit). ' +
   'If one mail covers several companies, return one entry per company. For "not_placement" mails return an empty companies list.';
+
+/** Uses Gemini (free tier) when GEMINI_API_KEY is set, otherwise Claude. */
+function extractDetails_(msg, subject, body, attachments) {
+  if (PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY')) {
+    return extractWithGemini_(msg, subject, body, attachments);
+  }
+  return extractWithClaude_(msg, subject, body, attachments);
+}
+
+function mailText_(msg, subject, body, attachments) {
+  const MAX_BODY = 60000;
+  const attachmentNames = attachments.map(a => a.getName()).join(', ') || 'none';
+  return 'From: ' + msg.getFrom() + '\nDate: ' + msg.getDate() + '\nSubject: ' + subject +
+    '\nAttachments: ' + attachmentNames +
+    (body.length > MAX_BODY ? '\n(Note: body was longer than ' + MAX_BODY + ' characters and is cut off.)' : '') +
+    '\n\n' + body.slice(0, MAX_BODY);
+}
+
+function pdfAttachments_(attachments) {
+  return attachments.filter(a => a.getContentType() === 'application/pdf' && a.getSize() < 8 * 1024 * 1024).slice(0, 3);
+}
+
+function extractWithGemini_(msg, subject, body, attachments) {
+  const props = PropertiesService.getScriptProperties();
+  const key = props.getProperty('GEMINI_API_KEY');
+  const model = props.getProperty('GEMINI_MODEL') || DEFAULT_GEMINI_MODEL;
+
+  const parts = pdfAttachments_(attachments).map(a => ({
+    inlineData: { mimeType: 'application/pdf', data: Utilities.base64Encode(a.getBytes()) },
+  }));
+  parts.push({
+    text: 'Return only JSON that matches this JSON Schema (every listed property must be present; use null when unknown):\n' +
+      JSON.stringify(EXTRACTION_SCHEMA) + '\n\n--- EMAIL ---\n' + mailText_(msg, subject, body, attachments),
+  });
+
+  const res = UrlFetchApp.fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
+    method: 'post',
+    contentType: 'application/json',
+    muteHttpExceptions: true,
+    headers: { 'x-goog-api-key': key },
+    payload: JSON.stringify({
+      systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+      contents: [{ role: 'user', parts: parts }],
+      generationConfig: { responseMimeType: 'application/json', temperature: 0 },
+    }),
+  });
+  const code = res.getResponseCode();
+  if (code !== 200) throw new Error('Gemini API HTTP ' + code + ': ' + res.getContentText().slice(0, 500));
+  const json = JSON.parse(res.getContentText());
+  const cand = (json.candidates || [])[0];
+  if (!cand || !cand.content) throw new Error('Gemini returned no answer: ' + res.getContentText().slice(0, 300));
+  const text = cand.content.parts.map(p => p.text || '').join('');
+  return cleanExtraction_(JSON.parse(text));
+}
+
+/** Gemini output is not schema-enforced, so fill in missing fields and fix types. */
+function cleanExtraction_(raw) {
+  const kinds = ['new_opportunity', 'shortlist', 'update', 'not_placement'];
+  const num = v => (v === null || v === undefined || v === '' || isNaN(Number(v))) ? null : Number(v);
+  const str = v => (v === null || v === undefined || v === '') ? null : String(v);
+  const out = { kind: kinds.indexOf(raw && raw.kind) >= 0 ? raw.kind : 'not_placement', companies: [] };
+  ((raw && raw.companies) || []).forEach(c => {
+    if (!c || !c.company) return;
+    out.companies.push({
+      company: String(c.company), role: str(c.role), stipend: str(c.stipend), ppo_ctc: str(c.ppo_ctc),
+      location: str(c.location), apply_via: str(c.apply_via) || 'Not mentioned', apply_link: str(c.apply_link),
+      deadline: str(c.deadline), min_cgpa: num(c.min_cgpa), min_10th: num(c.min_10th), min_12th: num(c.min_12th),
+      arrears_allowed: num(c.arrears_allowed), branches: Array.isArray(c.branches) ? c.branches.map(String) : [],
+      other_criteria: str(c.other_criteria), round: str(c.round),
+    });
+  });
+  return out;
+}
 
 function extractWithClaude_(msg, subject, body, attachments) {
   const key = PropertiesService.getScriptProperties().getProperty('ANTHROPIC_API_KEY');

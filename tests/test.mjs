@@ -69,3 +69,11 @@ mergeMail_(data, msg('Acme shortlist', 't2'), { kind: 'shortlist', companies: [{
 assert.equal(data.shortlists.length, 1);
 
 console.log('all tests passed');
+
+// Gemini output cleanup
+const cleaned = ctx.cleanExtraction_({ kind: 'shortlist', companies: [{ company: 'X', min_cgpa: '7.5', branches: null }, { role: 'no name' }] });
+assert.equal(cleaned.companies.length, 1);
+assert.equal(cleaned.companies[0].min_cgpa, 7.5);
+assert.equal(cleaned.companies[0].apply_via, 'Not mentioned');
+assert.equal(ctx.cleanExtraction_({ kind: 'weird' }).kind, 'not_placement');
+console.log('gemini cleanup ok');

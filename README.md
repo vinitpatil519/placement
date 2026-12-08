@@ -11,7 +11,7 @@ Mails that contain the NeoID — in the body or in an attached `.xlsx` / `.csv` 
 ```
 College Gmail ──(every 1 min)──> Google Apps Script (apps-script/Code.gs)
                                    ├─ NeoID search in body + .xlsx/.csv attachments
-                                   ├─ Claude API extracts company details (also reads PDF JDs)
+                                   ├─ Gemini (free) or Claude extracts company details (also reads PDF JDs)
                                    ├─ eligibility check against the profile in Code.gs
                                    └─ commits docs/data.json to this repo
 GitHub Pages serves docs/ ──> website polls data.json every 60 s
@@ -26,14 +26,16 @@ A new mail shows on the site within about 2–3 minutes: up to 1 minute for the 
    - Repository access: *Only select repositories* → `placement`.
    - Permissions: *Contents* → **Read and write**.
    - Copy the token.
-2. **Claude API key.** Create one at https://console.anthropic.com/settings/keys. Add a few dollars of credit.
+2. **AI key (pick one).**
+   - Free: Gemini API key from https://aistudio.google.com/apikey (sign in with any Google account). The free tier is enough for placement mail volume. On the free tier, Google may use the prompts to improve its products.
+   - Paid: Claude API key from https://console.anthropic.com/settings/keys (about 2 cents per placement mail on `claude-opus-5-5`).
 3. **Apps Script.** Sign in with the college account and open https://script.google.com.
    - Click *New project*. Name it "Placement Tracker".
    - Replace the contents of `Code.gs` with `apps-script/Code.gs` from this repo.
    - Open *Project Settings* (gear icon) → *Script Properties* and add:
      - `GITHUB_TOKEN` = the token from step 1
-     - `ANTHROPIC_API_KEY` = the key from step 2
-     - optional: `MODEL` (default is `claude-opus-5-5`; `claude-haiku-5-5` is much cheaper)
+     - `GEMINI_API_KEY` = the Gemini key from step 2, **or** `ANTHROPIC_API_KEY` = the Claude key. If both are set, Gemini is used.
+     - optional: `GEMINI_MODEL` (default `gemini-flash-latest`) or `MODEL` for Claude (default `claude-opus-5-5`; `claude-haiku-5-5` is much cheaper)
    - Back in the editor, select the `setup` function and click *Run*. Approve the Gmail and external request permissions.
 
 `setup` installs the 1-minute trigger and scans the last 30 days of mail. Later runs only look at new mail.
