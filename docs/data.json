@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:05:34.111Z",
+ "updated_at": "2026-12-08T20:10:15.530Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -172,8 +172,8 @@
    "reasons": [
     "2027 batch"
    ],
-   "updated": "2026-11-30T10:34:42.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a22c0516e0d48a4"
+   "updated": "2026-12-02T13:19:26.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a236e9acb91d2ca"
   },
   {
    "key": "xeno|implementationintern",
@@ -762,6 +762,50 @@
    ],
    "updated": "2026-12-02T13:00:34.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a236d339110c5c7"
+  },
+  {
+   "key": "xfanatical|technicalmarketingengineer",
+   "first_seen": "2026-12-02T12:54:33.000Z",
+   "company": "xFanatical",
+   "role": "Technical Marketing Engineer",
+   "stipend": "15,000 per month",
+   "ppo_ctc": "4.50 LPA",
+   "location": "Remote",
+   "deadline": "3-12-2026 (2.00 pm)",
+   "min_cgpa": 7,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Passout, No Standing Arrears, % in X and XII - 70% or 7.0 CGPA, in Pursuing Degree - 70% or 7.0 CGPA",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech (CSE, IT & related courses )"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Passout, No Standing Arrears, % in X and XII - 70% or 7.0 CGPA, in Pursuing Degree - 70% or 7.0 CGPA"
+   ],
+   "updated": "2026-12-02T12:54:33.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a236cdbf5663298"
+  },
+  {
+   "key": "hazelnutcyborginfrahcispl|businessdevelopmentexecutivebdetrainee",
+   "first_seen": "2026-12-02T13:11:47.000Z",
+   "company": "Hazelnut Cyborg Infra Solutions Pvt. Ltd. (HCISPL)",
+   "role": "Business Development Executive (BDE) Trainee",
+   "stipend": "₹10,000/month",
+   "ppo_ctc": "6.0 LPA",
+   "location": "Gurugram",
+   "deadline": "tomorrow at 10 am",
+   "other_criteria": "MBA",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA"
+   ],
+   "updated": "2026-12-02T13:11:47.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a236e35ae117d7a"
   }
  ],
  "shortlists": []
