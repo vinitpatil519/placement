@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:58:07.347Z",
+ "updated_at": "2026-12-08T20:58:50.213Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1327,6 +1327,62 @@
    ],
    "updated": "2026-12-05T06:41:27.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a244ef320851d35"
+  },
+  {
+   "key": "carrier|graduateengineertrainee",
+   "first_seen": "2026-12-07T05:51:11.000Z",
+   "company": "Carrier",
+   "role": "Graduate Engineer Trainee",
+   "ppo_ctc": "INR 9 LPA Fixed + Performance Bonus of upto INR 1 Lakh after completion of 1 year",
+   "location": "Pan India",
+   "apply_link": "https://www.carrier.com/carrier/en/worldwide/",
+   "deadline": "08th December 2026 (12.00 Noon)",
+   "min_cgpa": 7,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MECH",
+    "ECE",
+    "EEE"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (MECH, ECE, EEE)",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-07T05:53:52.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24f11b6bba4832"
+  },
+  {
+   "key": "credenceautomationandcontrolsystems|mechanicalcadcamengineeringinternproductdesignsolidworksactuatordivision",
+   "first_seen": "2026-12-07T05:58:34.000Z",
+   "company": "Credence Automation and Control Systems",
+   "role": "Mechanical / CAD-CAM Engineering Intern – Product Design- SolidWorks (Actuator Division)",
+   "stipend": "15000",
+   "ppo_ctc": "3 LPA",
+   "location": "Pune",
+   "deadline": "7-12-2026 (4.00 pm)",
+   "min_cgpa": 7.5,
+   "min_10th": 75,
+   "min_12th": 75,
+   "arrears_allowed": 0,
+   "other_criteria": "No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech Mech related branches",
+    "M.Tech Mech related branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 75%",
+    "Branch not listed (B.Tech Mech related branches, M.Tech Mech related branches)",
+    "No Standing Arrears"
+   ],
+   "updated": "2026-12-07T05:58:34.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a24f1092c84f57d"
   }
  ],
  "shortlists": []
