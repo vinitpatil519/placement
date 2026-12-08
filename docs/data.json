@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:13:20.073Z",
+ "updated_at": "2026-12-08T21:16:17.845Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -150,8 +150,8 @@
    "reasons": [
     "2027 Batch, No Standing Arrears, 60% or 6.0 CGPA in Pursuing Degree and UG (for PGs)"
    ],
-   "updated": "2026-12-07T04:21:47.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a24eb7f88f01aff"
+   "updated": "2026-12-08T09:51:18.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a254f24d189d61e"
   },
   {
    "key": "joulestowatts|enterprisecontextarchitectecaenterprisecontextintern",
@@ -1594,6 +1594,32 @@
    ],
    "updated": "2026-12-08T07:15:14.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a25482858f9076d"
+  },
+  {
+   "key": "mailmodo|businessdevelopmentrepresentativeintern",
+   "first_seen": "2026-12-08T07:53:43.000Z",
+   "company": "Mailmodo",
+   "role": "Business Development Representative Intern",
+   "stipend": "15000",
+   "ppo_ctc": "7 LPA",
+   "location": "Pan India",
+   "apply_link": "https://forms.gle/SqEvpfypttgHY6p56",
+   "deadline": "09-12-2026 (2:00 PM)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "60% or 6.0 CGPA in X, XII, and Pursuing Degree; No Standing Arrears",
+   "apply_via": "NeoPAT + company careers page",
+   "branches": [
+    "All B. Tech (CSE/IT) related branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "60% or 6.0 CGPA in X, XII, and Pursuing Degree; No Standing Arrears"
+   ],
+   "updated": "2026-12-08T07:53:43.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a254a4791d93335"
   }
  ],
  "shortlists": []
