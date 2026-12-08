@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:01:54.396Z",
+ "updated_at": "2026-12-08T21:03:16.553Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -395,7 +395,7 @@
    "ppo_ctc": "6 lakhs",
    "location": "Own location",
    "apply_link": "https://forms.cloud.microsoft/r/BjzAF2qRHf",
-   "deadline": "Monday 7th December, 2026 from 8:00 pm to 8:20 pm",
+   "deadline": "7th December 2026, 8:20 pm",
    "min_cgpa": 6,
    "min_10th": 60,
    "min_12th": 60,
@@ -410,8 +410,8 @@
     "Branch not listed (ALL B. Tech Branches)",
     "2027 Batch"
    ],
-   "updated": "2026-12-07T04:16:44.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a24eb8cc1cf1854"
+   "updated": "2026-12-07T14:17:00.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a250de6cb7bc304"
   },
   {
    "key": "jioplatforms|softwaredevelopmentengineerget",
@@ -1433,6 +1433,30 @@
    ],
    "updated": "2026-12-07T08:36:31.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a24fa745b22850a"
+  },
+  {
+   "key": "renaultnissanbusinesscentrerntbci|",
+   "first_seen": "2026-12-07T12:12:00.000Z",
+   "company": "Renault Nissan Technology & Business Centre India (RNTBCI)",
+   "location": "Chennai",
+   "apply_link": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=rqAXRpIagkSoM3utU1sykhFxV7lQ_OdOtxbPigsby25UMUpXMEdOTzZaT0hYQ0gyOExQWEtNSVZTVy4u&route=shorturl",
+   "arrears_allowed": 0,
+   "other_criteria": "2027 graduating batch (M.E. / M.Tech). Minimum 70% aggregate in Academics. Willingness to sign a 3-year Service Agreement.",
+   "apply_via": "Other / see mail",
+   "branches": [
+    "Mechanical Engineering",
+    "Automobile Engineering",
+    "Mechanical Design",
+    "Mechatronics Engineering",
+    "Embedded Systems / Embedded Software"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Mechanical Engineering, Automobile Engineering, Mechanical Design, Mechatronics Engineering, Embedded Systems / Embedded Software)",
+    "2027 graduating batch (M.E. / M.Tech). Minimum 70% aggregate in Academics. Willingness to sign a 3-year Service Agreement."
+   ],
+   "updated": "2026-12-07T12:12:00.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2506a54c2992f6"
   }
  ],
  "shortlists": []
