@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:39:13.040Z",
+ "updated_at": "2026-12-08T20:41:11.213Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -882,17 +882,15 @@
    "first_seen": "2026-12-03T12:31:09.000Z",
    "company": "Jindal Steel",
    "ppo_ctc": "10 LPA + 2 Lakhs Joining Bonus",
-   "deadline": "04-12-2026 11am",
+   "deadline": "04-12-2027 6pm",
    "min_10th": 70,
    "min_12th": 70,
    "arrears_allowed": 0,
-   "other_criteria": "Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses.",
-   "apply_via": "NeoPAT + company careers page",
+   "other_criteria": "Minimum 70% or equivalent CGPA with no active backlog during the campus drive; Minimum 90% Hunger score in Harrison Assessment; No more than one year gap between two consecutive academic courses; 2027 Batch",
+   "apply_via": "Other / see mail",
    "branches": [
     "Industrial Engineering",
-    "Fire & Safety",
-    "IT",
-    "Sustainability",
+    "Other (Fire & Safety, IT, Sustainability)",
     "Ceramics",
     "Chemical",
     "Mining",
@@ -903,11 +901,12 @@
    ],
    "eligible": "no",
    "reasons": [
-    "Branch not listed (Industrial Engineering, Fire & Safety, IT, Sustainability, Ceramics, Chemical, Mining, Electronics & Instr., Electrical, Metallurgical, Mechanical)",
-    "Minimum 90% Hunger score in Harrison Assessment. No more than one year gap between two consecutive academic courses."
+    "Branch not listed (Industrial Engineering, Other (Fire & Safety, IT, Sustainability), Ceramics, Chemical, Mining, Electronics & Instr., Electrical, Metallurgical, Mechanical)",
+    "Minimum 70% or equivalent CGPA with no active backlog during the campus drive; Minimum 90% Hunger score in Harrison Assessment; No more than one year gap between two consecutive academic courses; 2027 Batch"
    ],
-   "updated": "2026-12-04T05:17:26.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a23be2cf6892c78"
+   "updated": "2026-12-04T07:23:11.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23fef295efa565",
+   "location": "Vellore campus"
   },
   {
    "key": "ninjacart|businessanalyst",
