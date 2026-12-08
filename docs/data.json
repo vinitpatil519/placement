@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:03:19.840Z",
+ "updated_at": "2026-12-08T19:08:14.199Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -82,6 +82,23 @@
    ],
    "updated": "2026-11-30T04:58:43.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a22acda67a3b0c5"
+  },
+  {
+   "key": "aroviaai|foundingintern",
+   "first_seen": "2026-11-30T05:43:27.000Z",
+   "company": "AROVIA AI Pvt Ltd",
+   "role": "Founding Intern",
+   "location": "VIT Chennai",
+   "apply_link": "https://forms.gle/pqqA5Vuq6TQy8rH58",
+   "other_criteria": "Currently enrolled as a student at VIT Chennai, from any department or programme.",
+   "apply_via": "Other / see mail",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "Currently enrolled as a student at VIT Chennai, from any department or programme."
+   ],
+   "updated": "2026-11-30T05:43:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a22afb10e130fba"
   }
  ],
  "shortlists": []
