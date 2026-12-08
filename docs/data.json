@@ -1,5 +1,62 @@
 {
- "updated_at": null,
- "opportunities": [],
+ "updated_at": "2026-12-08T18:58:22.757Z",
+ "opportunities": [
+  {
+   "key": "embitel|interntraineesoftwareengineer",
+   "first_seen": "2026-09-10T05:20:08.000Z",
+   "company": "Embitel Technologies",
+   "role": "Intern, Trainee -Software Engineer",
+   "stipend": "B. Tech - 30000, M. Tech – 35000",
+   "ppo_ctc": "B. Tech - 9 LPA (If converted), M. Tech – 11 LPA (If converted)",
+   "location": "Bangalore",
+   "apply_link": "https://www.embitel.com/",
+   "deadline": "16-09-2026 (10 am)",
+   "min_cgpa": 6.5,
+   "min_10th": 61.75,
+   "min_12th": 61.75,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, % in X and XII – 65% or 6.5 CGPA, in Pursuing Degree – 65% or 6.5 CGPA, in UG (for PGs) – 65% or 6.5 CGPA, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B. Tech ( CSE / IT / ECE / EEE / MECH ) related branches only",
+    "M. Tech ( CSE / IT / ECE / EEE / MECH ) related branches only"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch, % in X and XII – 65% or 6.5 CGPA, in Pursuing Degree – 65% or 6.5 CGPA, in UG (for PGs) – 65% or 6.5 CGPA, No Standing Arrears"
+   ],
+   "updated": "2026-09-15T07:41:10.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a089c332b0a0201"
+  },
+  {
+   "key": "embitel|intern",
+   "first_seen": "2026-10-05T14:03:31.000Z",
+   "company": "Embitel Technologies",
+   "role": "Intern",
+   "stipend": "35000",
+   "ppo_ctc": "10 LPA",
+   "location": "Pan India",
+   "apply_link": "https://www.embitel.com/",
+   "deadline": "06th October 2026 (03.00 pm)",
+   "min_cgpa": 8.5,
+   "min_10th": 85,
+   "min_12th": 85,
+   "arrears_allowed": 0,
+   "other_criteria": "% in UG (for PGs) – 85% or 8.5 CGPA, Batch: 2027",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "M. Tech 5 year Integrated - (CSE in Artificial Intelligence and Machine Learning)",
+    "M. Tech (CSE with Specialization in Artificial Intelligence and Machine Learning)"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "CGPA 8.4 < 8.5",
+    "12th 72% < 85%",
+    "% in UG (for PGs) – 85% or 8.5 CGPA, Batch: 2027"
+   ],
+   "updated": "2026-10-05T14:03:31.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a089c332b0a0201"
+  }
+ ],
  "shortlists": []
 }
