@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:58:22.757Z",
+ "updated_at": "2026-12-08T19:03:19.840Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -56,6 +56,32 @@
    ],
    "updated": "2026-10-05T14:03:31.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a089c332b0a0201"
+  },
+  {
+   "key": "statusneo|associateengineer",
+   "first_seen": "2026-11-30T04:58:43.000Z",
+   "company": "StatusNeo",
+   "role": "Associate Engineer",
+   "stipend": "20000 per month",
+   "ppo_ctc": "8 LPA (If converted)",
+   "location": "Bengaluru",
+   "deadline": "1-12-2026 (9.00 am)",
+   "min_cgpa": 8,
+   "min_10th": 80,
+   "min_12th": 80,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech (CSE, IT & related courses )"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 80%",
+    "2027 Batch"
+   ],
+   "updated": "2026-11-30T04:58:43.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a22acda67a3b0c5"
   }
  ],
  "shortlists": []
