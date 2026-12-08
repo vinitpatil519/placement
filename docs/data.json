@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:27:57.073Z",
+ "updated_at": "2026-12-08T19:30:04.282Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -365,6 +365,25 @@
    ],
    "updated": "2026-12-01T06:46:27.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2305bbf3b9bf81"
+  },
+  {
+   "key": "zerowatt|foundersofficesales",
+   "first_seen": "2026-12-01T06:59:40.000Z",
+   "company": "Zerowatt",
+   "role": "Founder's Office / Sales",
+   "stipend": "10k",
+   "ppo_ctc": "7 LPA",
+   "location": "Chennai (Saidapet)",
+   "deadline": "9 am tomorrow",
+   "other_criteria": "MBA students or graduates, any specialisation",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA students or graduates, any specialisation"
+   ],
+   "updated": "2026-12-01T06:59:40.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23067eb66b6498"
   }
  ],
  "shortlists": []
