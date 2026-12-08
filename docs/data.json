@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:40:35.565Z",
+ "updated_at": "2026-12-08T19:45:40.919Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -501,20 +501,19 @@
    "ppo_ctc": "7.20 LPA",
    "location": "Gurgaon",
    "apply_link": "https://jandjsourcing.com/",
-   "deadline": "02-12-2026 10am",
+   "deadline": "02-12-2026 12noon",
    "min_cgpa": 8,
-   "min_10th": 75,
-   "min_12th": 75,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
    "arrears_allowed": 0,
-   "other_criteria": "No backlog allowed during entire duration of course. Academic gap (after HSc.) allowed: No.",
+   "other_criteria": "Academic gap (after HSc.) allowed: No. No backlog allowed during entire duration of course. % in X and XII – 75% or 7.5 CGPA (7.5 CGPA * 9.5 = 71.25%)",
    "apply_via": "NeoPAT only",
-   "eligible": "no",
+   "eligible": "yes",
    "reasons": [
-    "12th 72% < 75%",
-    "No backlog allowed during entire duration of course. Academic gap (after HSc.) allowed: No."
+    "Academic gap (after HSc.) allowed: No. No backlog allowed during entire duration of course. % in X and XII – 75% or 7.5 CGPA (7.5 CGPA * 9.5 = 71.25%)"
    ],
-   "updated": "2026-12-01T12:44:38.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
+   "updated": "2026-12-02T04:37:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2350b0d4cb7846"
   },
   {
    "key": "jjglobalsourcing|sourcinganalyst",
@@ -525,20 +524,19 @@
    "ppo_ctc": "7.20 LPA",
    "location": "Gurgaon",
    "apply_link": "https://jandjsourcing.com/",
-   "deadline": "02-12-2026 10am",
+   "deadline": "02-12-2026 12noon",
    "min_cgpa": 8,
-   "min_10th": 75,
-   "min_12th": 75,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
    "arrears_allowed": 1,
-   "other_criteria": "1 Backlog allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No.",
+   "other_criteria": "Academic gap (after HSc.) allowed: No. 1 Backlog allowed during the entire duration of course & No Active Backlogs. % in X and XII – 75% or 7.5 CGPA",
    "apply_via": "NeoPAT only",
-   "eligible": "no",
+   "eligible": "yes",
    "reasons": [
-    "12th 72% < 75%",
-    "1 Backlog allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No."
+    "Academic gap (after HSc.) allowed: No. 1 Backlog allowed during the entire duration of course & No Active Backlogs. % in X and XII – 75% or 7.5 CGPA"
    ],
-   "updated": "2026-12-01T12:44:38.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
+   "updated": "2026-12-02T04:37:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2350b0d4cb7846"
   },
   {
    "key": "jjglobalsourcing|technicalqualityengineer",
@@ -549,20 +547,19 @@
    "ppo_ctc": "4.80 LPA",
    "location": "Gurgaon",
    "apply_link": "https://jandjsourcing.com/",
-   "deadline": "02-12-2026 10am",
+   "deadline": "02-12-2026 12noon",
    "min_cgpa": 7.5,
-   "min_10th": 75,
-   "min_12th": 75,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
    "arrears_allowed": 2,
-   "other_criteria": "2 Backlogs allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No.",
+   "other_criteria": "Academic gap (after HSc.) allowed: No. 2 Backlogs allowed during the entire duration of course & No Active Backlogs. % in X and XII – 75% or 7.5 CGPA",
    "apply_via": "NeoPAT only",
-   "eligible": "no",
+   "eligible": "yes",
    "reasons": [
-    "12th 72% < 75%",
-    "2 Backlogs allowed during the entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No."
+    "Academic gap (after HSc.) allowed: No. 2 Backlogs allowed during the entire duration of course & No Active Backlogs. % in X and XII – 75% or 7.5 CGPA"
    ],
-   "updated": "2026-12-01T12:44:38.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
+   "updated": "2026-12-02T04:37:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2350b0d4cb7846"
   },
   {
    "key": "jjglobalsourcing|accountingexecutive",
@@ -573,20 +570,19 @@
    "ppo_ctc": "6 LPA",
    "location": "Gurgaon",
    "apply_link": "https://jandjsourcing.com/",
-   "deadline": "02-12-2026 10am",
+   "deadline": "02-12-2026 12noon",
    "min_cgpa": 7.5,
-   "min_10th": 75,
-   "min_12th": 75,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
    "arrears_allowed": 1,
-   "other_criteria": "1 Backlog allowed during entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No.",
+   "other_criteria": "Academic gap (after HSc.) allowed: No. 1 Backlog allowed during entire duration of course & No Active Backlogs. % in X and XII – 75% or 7.5 CGPA",
    "apply_via": "NeoPAT only",
-   "eligible": "no",
+   "eligible": "yes",
    "reasons": [
-    "12th 72% < 75%",
-    "1 Backlog allowed during entire duration of course & No Active Backlogs. Academic gap (after HSc.) allowed: No."
+    "Academic gap (after HSc.) allowed: No. 1 Backlog allowed during entire duration of course & No Active Backlogs. % in X and XII – 75% or 7.5 CGPA"
    ],
-   "updated": "2026-12-01T12:44:38.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a231a2a3faa00e8"
+   "updated": "2026-12-02T04:37:38.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2350b0d4cb7846"
   }
  ],
  "shortlists": []
