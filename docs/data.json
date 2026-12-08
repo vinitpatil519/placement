@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:20:37.105Z",
+ "updated_at": "2026-12-08T19:25:34.703Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -257,6 +257,32 @@
    ],
    "updated": "2026-11-30T11:24:46.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a22c3438b067848"
+  },
+  {
+   "key": "ericsson|onlyinternship",
+   "first_seen": "2026-12-01T05:28:06.000Z",
+   "company": "Ericsson",
+   "role": "Only Internship",
+   "stipend": "INR 35000/ month",
+   "location": "Chennai/Gurgaon",
+   "apply_link": "www.ericsson.com",
+   "deadline": "02nd December 2026 (10.00 am)",
+   "min_cgpa": 6.5,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
+   "arrears_allowed": 0,
+   "other_criteria": "Batch: 2027; Knowledge of AI/ML concepts and their application in R&D",
+   "apply_via": "NeoPAT + company careers page",
+   "branches": [
+    "CSE",
+    "IT"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Batch: 2027; Knowledge of AI/ML concepts and their application in R&D"
+   ],
+   "updated": "2026-12-01T05:28:06.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a23013f74af443d"
   }
  ],
  "shortlists": []
