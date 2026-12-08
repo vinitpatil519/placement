@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:57:32.894Z",
+ "updated_at": "2026-12-08T19:59:54.904Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -703,6 +703,34 @@
    ],
    "updated": "2026-12-02T10:49:49.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2365b8121249de"
+  },
+  {
+   "key": "accenture|engineeringservicesassociatemanagerspecialistsenioranalyst",
+   "first_seen": "2026-12-02T11:04:14.000Z",
+   "company": "Accenture",
+   "role": "Engineering Services Associate Manager / Specialist / Senior Analyst",
+   "location": "Pan India",
+   "apply_link": "www.accenture.com",
+   "deadline": "03rd December 2026 (02.00 pm)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "UG % in 60% or 6.0 CGPA for PGs; No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B. Tech (Civil Engineering)",
+    "M. Tech (Structural Engineering)",
+    "M. Tech (Construction Technology and Management)",
+    "M.Tech. (Construction Technology and Management) (5 Year Integrated Programme)"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (B. Tech (Civil Engineering), M. Tech (Structural Engineering), M. Tech (Construction Technology and Management), M.Tech. (Construction Technology and Management) (5 Year Integrated Programme))",
+    "UG % in 60% or 6.0 CGPA for PGs; No Standing Arrears"
+   ],
+   "updated": "2026-12-02T11:04:14.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2366e261f6f0aa"
   }
  ],
  "shortlists": []
