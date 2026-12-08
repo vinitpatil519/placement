@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:46:23.729Z",
+ "updated_at": "2026-12-08T20:48:57.123Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1203,6 +1203,49 @@
    ],
    "updated": "2026-12-04T11:47:29.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a240e8082ce93b5"
+  },
+  {
+   "key": "radwareinnovationcentre|itrecruiterintern",
+   "first_seen": "2026-12-04T11:59:27.000Z",
+   "company": "Radware Innovation Centre",
+   "role": "IT Recruiter Intern",
+   "stipend": "₹20,000 – ₹25,000 per month",
+   "location": "Bangalore",
+   "deadline": "11 am tomorrow",
+   "min_cgpa": 8.5,
+   "other_criteria": "MBA 2027 Batch, Excellent verbal and written communication skills, Good interpersonal and coordination skills, Basic knowledge of MS Excel and MS Office, Strong interest in IT recruitment and talent acquisition.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MBA HR"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "CGPA 8.4 < 8.5",
+    "Branch not listed (MBA HR)",
+    "MBA 2027 Batch, Excellent verbal and written communication skills, Good interpersonal and coordination skills, Basic knowledge of MS Excel and MS Office, Strong interest in IT recruitment and talent acquisition."
+   ],
+   "updated": "2026-12-04T11:59:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a240ed68f3b6184"
+  },
+  {
+   "key": "achnet|businessdevelopmentexecutive",
+   "first_seen": "2026-12-04T12:11:18.000Z",
+   "company": "ACHNET",
+   "role": "Business Development Executive",
+   "ppo_ctc": "Up to 7 LPA",
+   "deadline": "11 am tomorrow",
+   "other_criteria": "Specialization in Marketing, Sales, Business Development, or Human Resources preferred.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MBA"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (MBA)",
+    "Specialization in Marketing, Sales, Business Development, or Human Resources preferred."
+   ],
+   "updated": "2026-12-04T12:11:18.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a240f83f29e4196"
   }
  ],
  "shortlists": []
