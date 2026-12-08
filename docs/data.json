@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:45:04.453Z",
+ "updated_at": "2026-12-08T20:46:23.729Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1186,6 +1186,23 @@
    ],
    "updated": "2026-12-04T11:28:19.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a240cfb3eb23ab4"
+  },
+  {
+   "key": "nokia|ideathonparticipant",
+   "first_seen": "2026-12-04T11:47:29.000Z",
+   "company": "Nokia",
+   "role": "Ideathon Participant",
+   "apply_link": "https://forms.cloud.microsoft/e/7wPH1DWyCq",
+   "deadline": "11 December 2026",
+   "other_criteria": "Ideas can be submitted individually or as a team comprising of maximum 3 members.",
+   "apply_via": "Other / see mail",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "Ideas can be submitted individually or as a team comprising of maximum 3 members."
+   ],
+   "updated": "2026-12-04T11:47:29.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a240e8082ce93b5"
   }
  ],
  "shortlists": []
