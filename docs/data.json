@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T18:48:28.186Z",
+ "updated_at": "2026-12-09T18:49:42.128Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1745,10 +1745,10 @@
   {
    "key": "dhlitservices|associatetrainee",
    "first_seen": "2026-11-19T06:42:41.000Z",
-   "company": "DHL IT Services India",
+   "company": "DHL IT Services",
    "role": "Associate trainee",
    "ppo_ctc": "11 LPA, Plus 1 Lakh of joining bonus.",
-   "location": "Indore",
+   "location": "VIT Vellore Campus",
    "apply_link": "www.dhl.com",
    "deadline": "20th Nov 2026 (10.00 am)",
    "min_cgpa": 7.5,
@@ -1764,8 +1764,8 @@
    "reasons": [
     "2027 Batch, % in X and XII – 75% or 7.5 CGPA, in Pursuing Degree – 75% or 7.5 CGPA, No Standing Arrears"
    ],
-   "updated": "2026-12-09T04:44:44.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a1f28c02d207c6e"
+   "updated": "2026-12-09T10:15:02.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a25a4d8f20e03d0"
   },
   {
    "key": "cognizant|programmeranalysttraineegenc",
