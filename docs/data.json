@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-09T18:40:08.800Z",
+ "updated_at": "2026-12-09T18:44:46.875Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
    "first_seen": "2026-09-10T05:20:08.000Z",
-   "company": "Embitel Technologies",
+   "company": "Embitel",
    "role": "Intern, Trainee -Software Engineer",
    "stipend": "30000",
    "ppo_ctc": "9 LPA (If converted)",
-   "location": "Bangalore",
+   "location": "Own location",
    "apply_link": "https://www.embitel.com/",
    "deadline": "04th December 2026 (6.00 pm)",
    "min_cgpa": 9,
@@ -26,8 +26,8 @@
     "12th 72% < 85.5%",
     "2027 Batch"
    ],
-   "updated": "2026-12-04T06:27:48.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a089c332b0a0201"
+   "updated": "2026-12-09T04:46:30.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2561e8bb547e88"
   },
   {
    "key": "embitel|intern",
@@ -1752,20 +1752,19 @@
    "apply_link": "www.dhl.com",
    "deadline": "20th Nov 2026 (10.00 am)",
    "min_cgpa": 7.5,
-   "min_10th": 75,
-   "min_12th": 75,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
    "arrears_allowed": 0,
-   "other_criteria": "2027 Batch",
+   "other_criteria": "2027 Batch, % in X and XII – 75% or 7.5 CGPA, in Pursuing Degree – 75% or 7.5 CGPA, No Standing Arrears",
    "apply_via": "NeoPAT only",
    "branches": [
     "B. Tech ( CSE / IT ) related branches only"
    ],
-   "eligible": "no",
+   "eligible": "yes",
    "reasons": [
-    "12th 72% < 75%",
-    "2027 Batch"
+    "2027 Batch, % in X and XII – 75% or 7.5 CGPA, in Pursuing Degree – 75% or 7.5 CGPA, No Standing Arrears"
    ],
-   "updated": "2026-11-24T05:21:52.000Z",
+   "updated": "2026-12-09T04:44:44.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a1f28c02d207c6e"
   }
  ],
