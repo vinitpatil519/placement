@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T18:44:46.875Z",
+ "updated_at": "2026-12-09T18:48:28.186Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1766,6 +1766,51 @@
    ],
    "updated": "2026-12-09T04:44:44.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a1f28c02d207c6e"
+  },
+  {
+   "key": "cognizant|programmeranalysttraineegenc",
+   "first_seen": "2026-12-09T08:16:49.000Z",
+   "company": "Cognizant",
+   "role": "Programmer Analyst Trainee (GenC)",
+   "apply_link": "https://app.joinsuperset.com/company/cognizant/GenC-2027-OnCampus-GenC.html",
+   "deadline": "December 15, 2026, until 11:59 pm",
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "Students graduating in 2027 with a B.E. / B.Tech. / M.E. / M.Tech. degree (streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded). Minimum 60% in X, XII/Diploma, UG and PG with no standing arrears. Students who already attended Cognizant selection (ACE / NPN Digital nurture) process are not eligible. Must have a PAN card during the selection process.",
+   "apply_via": "Other / see mail",
+   "eligible": "yes",
+   "reasons": [
+    "Students graduating in 2027 with a B.E. / B.Tech. / M.E. / M.Tech. degree (streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded). Minimum 60% in X, XII/Diploma, UG and PG with no standing arrears. Students who already attended Cognizant selection (ACE / NPN Digital nurture) process are not eligible. Must have a PAN card during the selection process."
+   ],
+   "updated": "2026-12-09T08:16:49.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a259e13b2485033"
+  },
+  {
+   "key": "drdoinstrumentsresearchanddevelopmentestablishmentirde|intern",
+   "first_seen": "2026-12-09T08:57:34.000Z",
+   "company": "DRDO - Instruments Research and Development Establishment (IRDE)",
+   "role": "Intern",
+   "stipend": "5,000/- Per Month",
+   "location": "IRDE, Dehradun-248008",
+   "deadline": "11 Dec 2026",
+   "min_cgpa": 7.5,
+   "other_criteria": "Age Limit:-Below 28 Years. Final year students pursuing Graduate/Post Graduate in Engineering and Science, full time course.",
+   "apply_via": "Other / see mail",
+   "branches": [
+    "Electronics",
+    "Electronics &Communication Engineering",
+    "Electronics & Instrumentation",
+    "Mechanical Engineering",
+    "Physics/Applied Optics/Opto-Electronics",
+    "Computer Science & Engineering"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Age Limit:-Below 28 Years. Final year students pursuing Graduate/Post Graduate in Engineering and Science, full time course."
+   ],
+   "updated": "2026-12-09T08:57:34.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a25a06b45b5aa48"
   }
  ],
  "shortlists": []
