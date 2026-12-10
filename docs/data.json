@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T09:05:15.508Z",
+ "updated_at": "2026-12-10T18:40:58.974Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1579,7 +1579,7 @@
    "role": "Internship (Sales & Marketing)",
    "stipend": "₹25,000 per month",
    "ppo_ctc": "₹6 LPA",
-   "location": "Chennai",
+   "location": "VIT Chennai (AB2 5th floor)",
    "deadline": "10 am tomorrow",
    "other_criteria": "2027 batch; Minimum 70% aggregate or equivalent CGPA; Strong proficiency in Advanced Excel and data management skills; Good communication skills; Strong analytical and problem-solving abilities; Keen interest in analytics and data-driven decision-making; 2-year service agreement",
    "apply_via": "NeoPAT only",
@@ -1591,8 +1591,8 @@
     "Branch not listed (MBA in Sales & Marketing)",
     "2027 batch; Minimum 70% aggregate or equivalent CGPA; Strong proficiency in Advanced Excel and data management skills; Good communication skills; Strong analytical and problem-solving abilities; Keen interest in analytics and data-driven decision-making; 2-year service agreement"
    ],
-   "updated": "2026-12-08T07:15:14.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a25482858f9076d"
+   "updated": "2026-12-10T13:23:53.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a26020939642b13"
   },
   {
    "key": "mailmodo|businessdevelopmentrepresentativeintern",
@@ -1871,6 +1871,32 @@
    ],
    "updated": "2026-12-10T09:03:36.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a25f323de1f9008"
+  },
+  {
+   "key": "lavainternational|mechanicalpurchaseengineer",
+   "first_seen": "2026-12-10T13:53:00.000Z",
+   "company": "LAVA International Limited",
+   "role": "Mechanical Purchase Engineer",
+   "stipend": "15000",
+   "ppo_ctc": "6 LPA",
+   "location": "Noida Corporate Office",
+   "apply_link": "www.lavamobiles.com",
+   "deadline": "11th December 2026 (4.00 pm)",
+   "min_cgpa": 6,
+   "min_10th": 57,
+   "min_12th": 57,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech (Mechanical) related branches."
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch"
+   ],
+   "updated": "2026-12-10T13:53:00.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a26039ed21e69d0"
   }
  ],
  "shortlists": []
