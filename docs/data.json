@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:59:14.773Z",
+ "updated_at": "2026-12-10T04:04:14.790Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1830,6 +1830,25 @@
    ],
    "updated": "2026-12-10T03:57:43.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a25e1a7b96cea25"
+  },
+  {
+   "key": "infinitisoftware|managementtrainee",
+   "first_seen": "2026-12-10T04:02:42.000Z",
+   "company": "Infiniti Software Solutions Pvt. Ltd.",
+   "role": "Management Trainee",
+   "ppo_ctc": "Up to ₹7 LPA CTC",
+   "location": "Chennai (On-site)",
+   "apply_link": "https://docs.google.com/forms/d/122jb3HdSrLJuDrr8ndA1vM84G7u3kcuBsZ6d0twC6Oo/viewform",
+   "deadline": "Monday, 14 December 2026",
+   "other_criteria": "MBA/PGDM – 2027 Graduating Batch Only",
+   "apply_via": "Other / see mail",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA/PGDM – 2027 Graduating Batch Only"
+   ],
+   "updated": "2026-12-10T04:02:42.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a25e1f064087681"
   }
  ],
  "shortlists": []
