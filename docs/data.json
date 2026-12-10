@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T06:04:31.239Z",
+ "updated_at": "2026-12-10T09:05:15.508Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1848,6 +1848,29 @@
    ],
    "updated": "2026-12-10T04:02:42.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a25e1f064087681"
+  },
+  {
+   "key": "revature|appliedresearchengineer",
+   "first_seen": "2026-12-10T09:03:36.000Z",
+   "company": "Revature",
+   "role": "Applied Research Engineer",
+   "stipend": "₹40,000 per month",
+   "ppo_ctc": "₹15–25 LPA",
+   "location": "Chennai",
+   "apply_link": "https://forms.cloud.microsoft/r/RdGZZteQjx",
+   "min_10th": 60,
+   "min_12th": 60,
+   "other_criteria": "Minimum 60% throughout academics – 10th, 12th / Diploma, UG and PG (if applicable). Batch: 2027.",
+   "apply_via": "Other / see mail",
+   "branches": [
+    "All branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Minimum 60% throughout academics – 10th, 12th / Diploma, UG and PG (if applicable). Batch: 2027."
+   ],
+   "updated": "2026-12-10T09:03:36.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a25f323de1f9008"
   }
  ],
  "shortlists": []
