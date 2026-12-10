@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:21:16.836Z",
+ "updated_at": "2026-12-10T03:59:14.773Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1811,6 +1811,25 @@
    ],
    "updated": "2026-12-09T08:57:34.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a25a06b45b5aa48"
+  },
+  {
+   "key": "tataelxsi|dreamcoreinternship",
+   "first_seen": "2026-12-10T03:57:43.000Z",
+   "company": "Tata Elxsi",
+   "role": "Dream Core Internship",
+   "stipend": "15,000",
+   "ppo_ctc": "3.5 LPA + Variables",
+   "location": "Chennai",
+   "deadline": "5 pm today",
+   "other_criteria": "Qualification: MBA; 2027 Batch; Candidates should be available to start the internship immediately.",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "Qualification: MBA; 2027 Batch; Candidates should be available to start the internship immediately."
+   ],
+   "updated": "2026-12-10T03:57:43.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a25e1a7b96cea25"
   }
  ],
  "shortlists": []
