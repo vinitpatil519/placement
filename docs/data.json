@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:39:49.119Z",
+ "updated_at": "2026-12-11T18:40:28.664Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2070,6 +2070,85 @@
    ],
    "updated": "2026-12-11T12:35:16.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2651ad077e0887"
+  },
+  {
+   "key": "rohmsemiconductor|designengineeringinternverificationteam",
+   "first_seen": "2026-12-11T12:44:17.000Z",
+   "company": "Rohm Semiconductor",
+   "role": "Design Engineering Intern / Verification Team",
+   "stipend": "25k",
+   "ppo_ctc": "10 LPA",
+   "deadline": "2 pm tomorrow",
+   "other_criteria": "PG & UG - EEE related",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "EEE related"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (EEE related)",
+    "PG & UG - EEE related"
+   ],
+   "updated": "2026-12-11T12:44:17.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a265230ad6528ae"
+  },
+  {
+   "key": "rohmsemiconductor|designengineeringinterndesignteam",
+   "first_seen": "2026-12-11T12:44:17.000Z",
+   "company": "Rohm Semiconductor",
+   "role": "Design Engineering Intern / Design Team",
+   "stipend": "25k",
+   "ppo_ctc": "10 LPA",
+   "deadline": "2 pm tomorrow",
+   "other_criteria": "PG & UG - EEE related",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "EEE related"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (EEE related)",
+    "PG & UG - EEE related"
+   ],
+   "updated": "2026-12-11T12:44:17.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a265230ad6528ae"
+  },
+  {
+   "key": "rohmsemiconductor|marketingcommunicationsexecutive",
+   "first_seen": "2026-12-11T12:44:17.000Z",
+   "company": "Rohm Semiconductor",
+   "role": "Marketing Communications Executive",
+   "stipend": "25k",
+   "ppo_ctc": "6 LPA",
+   "deadline": "2 pm tomorrow",
+   "other_criteria": "MBA in Marketing",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA in Marketing"
+   ],
+   "updated": "2026-12-11T12:44:17.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a265230ad6528ae"
+  },
+  {
+   "key": "rohmsemiconductor|hrinternhrtrainee",
+   "first_seen": "2026-12-11T12:44:17.000Z",
+   "company": "Rohm Semiconductor",
+   "role": "HR Intern / HR Trainee",
+   "stipend": "25k",
+   "ppo_ctc": "6 LPA",
+   "location": "Bangalore",
+   "deadline": "2 pm tomorrow",
+   "other_criteria": "MBA in HR. Male candidates preferred.",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA in HR. Male candidates preferred."
+   ],
+   "updated": "2026-12-11T12:44:17.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a265230ad6528ae"
   }
  ],
  "shortlists": []
