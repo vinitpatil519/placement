@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T08:18:22.448Z",
+ "updated_at": "2026-12-11T08:41:17.934Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1984,6 +1984,28 @@
    ],
    "updated": "2026-12-10T11:51:24.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a259e13b2485033"
+  },
+  {
+   "key": "photon|salesanalyst",
+   "first_seen": "2026-12-11T08:39:40.000Z",
+   "company": "Photon",
+   "role": "Sales Analyst",
+   "ppo_ctc": "8.5 CTC (7 lakhs Fixed, 1 Lakh Sales Bonus and 50K Retention Bonus after 1 year)",
+   "location": "Bangalore – 7 | Chennai – 17",
+   "deadline": "10 am tomorrow",
+   "min_cgpa": 8,
+   "other_criteria": "MBA/PGDM students specializing in Sales & Marketing. Undergraduate Qualification: Engineering, IT, or Business Administration preferred. Experience: 0–1 year. Shift Flexibility: US Night Shift.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Sales & Marketing"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Sales & Marketing)",
+    "MBA/PGDM students specializing in Sales & Marketing. Undergraduate Qualification: Engineering, IT, or Business Administration preferred. Experience: 0–1 year. Shift Flexibility: US Night Shift."
+   ],
+   "updated": "2026-12-11T08:39:40.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a26442e2586ae03"
   }
  ],
  "shortlists": []
