@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T04:05:20.238Z",
+ "updated_at": "2026-12-11T05:15:17.168Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1900,6 +1900,24 @@
    ],
    "updated": "2026-12-10T13:53:00.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a26039ed21e69d0"
+  },
+  {
+   "key": "versunihome|salestrainee",
+   "first_seen": "2026-12-11T05:13:15.000Z",
+   "company": "Versuni India Home Solutions Ltd.",
+   "role": "Sales Trainee",
+   "ppo_ctc": "11.75 LPA [~09 LPA (fixed) + ~2 LPA (Variable) + 0.75 LPA (Joining Bonus)]",
+   "location": "Field territories across India",
+   "deadline": "10 am tomorrow",
+   "other_criteria": "MBA 2025–2027 batch",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA 2025–2027 batch"
+   ],
+   "updated": "2026-12-11T05:13:15.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2638602e8dc603"
   }
  ],
  "shortlists": []
