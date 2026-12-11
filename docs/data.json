@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T03:32:25.599Z",
+ "updated_at": "2026-12-11T04:05:20.238Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -769,22 +769,25 @@
    "stipend": "15,000 per month",
    "ppo_ctc": "4.50 LPA",
    "location": "Remote",
-   "deadline": "3-12-2026 (2.00 pm)",
+   "deadline": "11/12/2026 5.00 pm",
    "min_cgpa": 7,
    "min_10th": 70,
    "min_12th": 70,
    "arrears_allowed": 0,
-   "other_criteria": "2027 Passout, No Standing Arrears, % in X and XII - 70% or 7.0 CGPA, in Pursuing Degree - 70% or 7.0 CGPA",
-   "apply_via": "NeoPAT only",
+   "other_criteria": "Graduation Year: 2027 Passout",
+   "apply_via": "Other / see mail",
    "branches": [
-    "B.Tech (CSE, IT & related courses )"
+    "CSE",
+    "IT",
+    "related courses"
    ],
    "eligible": "yes",
    "reasons": [
-    "2027 Passout, No Standing Arrears, % in X and XII - 70% or 7.0 CGPA, in Pursuing Degree - 70% or 7.0 CGPA"
+    "Graduation Year: 2027 Passout"
    ],
-   "updated": "2026-12-02T12:54:33.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a236cdbf5663298"
+   "updated": "2026-12-11T04:03:10.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2634690e769868",
+   "apply_link": "https://forms.gle/ojdf8eE6atpTqtcY8"
   },
   {
    "key": "hazelnutcyborginfrahcispl|businessdevelopmentexecutivebdetrainee",
