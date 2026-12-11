@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T08:41:17.934Z",
+ "updated_at": "2026-12-11T10:47:17.526Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2006,6 +2006,20 @@
    ],
    "updated": "2026-12-11T08:39:40.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a26442e2586ae03"
+  },
+  {
+   "key": "synchrony|cybersecurityinternship",
+   "first_seen": "2026-12-11T10:44:00.000Z",
+   "company": "Synchrony",
+   "role": "Cybersecurity Internship",
+   "apply_link": "https://lnkd.in/p/euq-Z8hz",
+   "apply_via": "Other / see mail",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail"
+   ],
+   "updated": "2026-12-11T10:44:00.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a264af40857c041"
   }
  ],
  "shortlists": []
