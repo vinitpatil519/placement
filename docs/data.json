@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T05:37:15.586Z",
+ "updated_at": "2026-12-11T07:00:22.350Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1939,6 +1939,32 @@
    ],
    "updated": "2026-12-11T05:35:14.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2639a159e193fe"
+  },
+  {
+   "key": "amagilabs|sdeintern",
+   "first_seen": "2026-12-11T07:00:02.000Z",
+   "company": "Amagi Labs",
+   "role": "SDE Intern",
+   "stipend": "30000",
+   "ppo_ctc": "15 LPA + 3 LPA Joining bonus (if converted)",
+   "location": "Bengaluru",
+   "apply_link": "www.amagi.com",
+   "deadline": "12th December 2026 (11.00 am)",
+   "min_cgpa": 7,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "70% or 7.0 CGPA in Pursuing Degree; 2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech (CSE/IT/ECE) related branches."
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "70% or 7.0 CGPA in Pursuing Degree; 2027 Batch"
+   ],
+   "updated": "2026-12-11T07:00:02.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a263e65d55b0930"
   }
  ],
  "shortlists": []
