@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:00:22.350Z",
+ "updated_at": "2026-12-11T08:18:22.448Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1965,6 +1965,25 @@
    ],
    "updated": "2026-12-11T07:00:02.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a263e65d55b0930"
+  },
+  {
+   "key": "cognizant|genc",
+   "first_seen": "2026-12-10T11:51:24.000Z",
+   "company": "Cognizant",
+   "role": "Gen C",
+   "apply_link": "https://app.joinsuperset.com/company/cognizant/GenC-2027-OnCampus-GenC.html",
+   "deadline": "December 15, 2026, until 11:59 pm",
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "Students graduating in 2027 with a B.E. / B.Tech. / M.E. / M. Tech. degree are eligible (students from streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded). M.Tech 5 year Students are also eligible. Consistent academic record with a minimum of 60% in X, XII/Diploma, UG and PG with no standing arrears. Students who already attended the Cognizant selection (ACE / NPN Digital nurture) process are not eligible. Must have a PAN card during the selection process.",
+   "apply_via": "Other / see mail",
+   "eligible": "yes",
+   "reasons": [
+    "Students graduating in 2027 with a B.E. / B.Tech. / M.E. / M. Tech. degree are eligible (students from streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded). M.Tech 5 year Students are also eligible. Consistent academic record with a minimum of 60% in X, XII/Diploma, UG and PG with no standing arrears. Students who already attended the Cognizant selection (ACE / NPN Digital nurture) process are not eligible. Must have a PAN card during the selection process."
+   ],
+   "updated": "2026-12-10T11:51:24.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a259e13b2485033"
   }
  ],
  "shortlists": []
