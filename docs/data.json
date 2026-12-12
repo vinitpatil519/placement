@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:40:28.664Z",
+ "updated_at": "2026-12-12T04:24:18.888Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -959,13 +959,13 @@
    "key": "zifo|",
    "first_seen": "2026-12-04T06:59:52.000Z",
    "company": "Zifo",
-   "ppo_ctc": "~ INR 4.8 LPA",
+   "ppo_ctc": "INR 4.8 LPA",
    "apply_link": "https://zq.zifornd.com",
    "min_10th": 70,
    "min_12th": 70,
    "arrears_allowed": 1,
-   "other_criteria": "Batch 2027. Consistent academic record of about 70% in 10th, 12th, UG & PG. Backlog must be cleared before joining. Service Agreement for 2 years from date of joining.",
-   "apply_via": "Other / see mail",
+   "other_criteria": "2027 Batch, Consistent academic record of about 70% in UG & PG, Service Agreement for 2 years from date of joining, Backlog must be cleared before joining",
+   "apply_via": "Company careers page only",
    "branches": [
     "Advanced Zoology & Biotechnology",
     "Analytical Chemistry",
@@ -1045,10 +1045,11 @@
    "eligible": "no",
    "reasons": [
     "Branch not listed (Advanced Zoology & Biotechnology, Analytical Chemistry, Applied Biotechnology, Applied Chemistry, Applied Mathematics, Applied Microbiology, Applied Regulatory & Toxicology, Applied Statistics and Data Analytics, Bio Pharmaceutical Technology, Biochemistry, Biochemistry & Biotechnology, Biochemistry and Molecular Biology, Bioengineering, Bioinformatics, Bioinformatics and Data Science, Biology, Biomedical Engineering, Biomedical Genetics, Biomedical Instrumentation Science, Biomedical Science, Bio nanotechnology, Biostatistics, Biotechnology, Biotechnology & Biochemical, Biotechnology & Botany, Biotechnology and Bioinformatics, Botany, BPharm, Chemistry, Clinical Biochemistry, Clinical Microbiology, Clinical Nutrition, Clinical Research, Computational Biology, Data Analytics, Data Science, Environmental Biotechnology, Food & Nutrition, Food Chemistry and Food Processing, Food Processing, Food Processing and Nutrition Science, Food Science and Nutrition, Food Science and Technology, Food Service Management and Dietetics, Food Technology, Food Technology and Management, Genetic Engineering, Genetics, Human Genetics, Human Nutrition, Industrial Biotechnology, Mathematics, Mathematics and Big Data, Mathematics and Scientific Computing, Medical Bioinformatics, Medical Bio nanotechnology, Medical Biotechnology, Medical Electronics, Medical Instrumentation, Medical Lab Technology, Medical Nanotechnology, Microbiology, Molecular Biology, Molecular Genetics, Nano Science and Technology, Nutrition and Dietetics, Nutrition, Food Service & Dietetics, Organic Chemistry, Pharmaceutical Technology, Plant Biology & Biotechnology, Plant Biotechnology, Statistics, Stem cell & Regenerative Medicine, Zoology)",
-    "Batch 2027. Consistent academic record of about 70% in 10th, 12th, UG & PG. Backlog must be cleared before joining. Service Agreement for 2 years from date of joining."
+    "2027 Batch, Consistent academic record of about 70% in UG & PG, Service Agreement for 2 years from date of joining, Backlog must be cleared before joining"
    ],
-   "updated": "2026-12-04T06:59:52.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a23fd9a48852f79"
+   "updated": "2026-12-12T04:24:01.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2687dd5a767a81",
+   "deadline": "21 December 2026"
   },
   {
    "key": "xponentai|dataengineer",
