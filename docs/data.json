@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T10:25:17.760Z",
+ "updated_at": "2026-12-14T11:05:25.943Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2181,6 +2181,34 @@
    ],
    "updated": "2026-12-14T10:23:03.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27414b24ba2f3d"
+  },
+  {
+   "key": "agilisiumconsulting|dreamcoreinternship",
+   "first_seen": "2026-12-14T11:02:11.000Z",
+   "company": "Agilisium Consulting",
+   "role": "Dream Core Internship",
+   "stipend": "10,000 for B.Tech",
+   "ppo_ctc": "4 LPA",
+   "location": "Chennai, World Trade Centre 1st floor of Tower B, 5/142, Rajiv Gandhi Salai, Perungudi, Chennai, Tamil Nadu 600096",
+   "apply_link": "https://forms.gle/vqMriYMtAC1sfATz5",
+   "deadline": "15-12-2026 (11:00 am)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "Service agreement - 3 years, separation fee of INR 3,00,000",
+   "apply_via": "Other / see mail",
+   "branches": [
+    "B Tech computer science and engineering (spec in bioinformatics)",
+    "B Tech computer science engineering in health informatics",
+    "M Tech 5 year integrated computer science engineering with data science"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Service agreement - 3 years, separation fee of INR 3,00,000"
+   ],
+   "updated": "2026-12-14T11:02:11.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27438853067e14"
   }
  ],
  "shortlists": []
