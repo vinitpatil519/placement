@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T07:58:31.261Z",
+ "updated_at": "2026-12-14T08:35:16.783Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -1972,20 +1972,27 @@
    "key": "cognizant|genc",
    "first_seen": "2026-12-10T11:51:24.000Z",
    "company": "Cognizant",
-   "role": "Gen C",
+   "role": "GenC",
    "apply_link": "https://app.joinsuperset.com/company/cognizant/GenC-2027-OnCampus-GenC.html",
    "deadline": "December 15, 2026, until 11:59 pm",
    "min_10th": 60,
    "min_12th": 60,
    "arrears_allowed": 0,
-   "other_criteria": "Students graduating in 2027 with a B.E. / B.Tech. / M.E. / M. Tech. degree are eligible (students from streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded). M.Tech 5 year Students are also eligible. Consistent academic record with a minimum of 60% in X, XII/Diploma, UG and PG with no standing arrears. Students who already attended the Cognizant selection (ACE / NPN Digital nurture) process are not eligible. Must have a PAN card during the selection process.",
+   "other_criteria": "Batch graduating in 2027. Students from streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded. Consistent academic record with a minimum of 60% in X, XII/Diploma, UG and PG (if applicable) with no standing arrears. Students who already attended the Cognizant selection (ACE / NPN Digital nurture) process are not eligible for this drive. Must have a PAN card during the selection process.",
    "apply_via": "Other / see mail",
-   "eligible": "yes",
+   "eligible": "no",
    "reasons": [
-    "Students graduating in 2027 with a B.E. / B.Tech. / M.E. / M. Tech. degree are eligible (students from streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded). M.Tech 5 year Students are also eligible. Consistent academic record with a minimum of 60% in X, XII/Diploma, UG and PG with no standing arrears. Students who already attended the Cognizant selection (ACE / NPN Digital nurture) process are not eligible. Must have a PAN card during the selection process."
+    "Branch not listed (B.E., B.Tech., M.E., M.Tech.)",
+    "Batch graduating in 2027. Students from streams such as Leather Technology, Food Technology, Fashion Technology, etc. and dual-degree students are excluded. Consistent academic record with a minimum of 60% in X, XII/Diploma, UG and PG (if applicable) with no standing arrears. Students who already attended the Cognizant selection (ACE / NPN Digital nurture) process are not eligible for this drive. Must have a PAN card during the selection process."
    ],
-   "updated": "2026-12-10T11:51:24.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a259e13b2485033"
+   "updated": "2026-12-14T08:39:27.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a259e13b2485033",
+   "branches": [
+    "B.E.",
+    "B.Tech.",
+    "M.E.",
+    "M.Tech."
+   ]
   },
   {
    "key": "photon|salesanalyst",
