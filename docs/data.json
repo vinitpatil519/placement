@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T04:57:33.839Z",
+ "updated_at": "2026-12-15T04:58:23.144Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2283,6 +2283,31 @@
    ],
    "updated": "2026-12-15T04:56:06.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2780fba30aa4ce"
+  },
+  {
+   "key": "knolskapesoftwaresolution|",
+   "first_seen": "2026-12-15T04:58:13.000Z",
+   "company": "KNOLSKAPE SOFTWARE SOLUTION Pvt. Ltd",
+   "stipend": "45000",
+   "ppo_ctc": "10 LPA",
+   "location": "Bengaluru",
+   "apply_link": "http://www.knolskape.com/",
+   "deadline": "15th December 2026 (06.00 pm)",
+   "min_cgpa": 7,
+   "min_10th": 70,
+   "min_12th": 70,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech (CSE/IT) related branches."
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch"
+   ],
+   "updated": "2026-12-15T04:58:13.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a278101d9ffde50"
   }
  ],
  "shortlists": []
