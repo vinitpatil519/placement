@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T04:29:14.564Z",
+ "updated_at": "2026-12-15T04:57:33.839Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2265,6 +2265,24 @@
    "mail_link": "https://mail.google.com/mail/#all/1a0d7f1b6042c603",
    "role": "Dream Internship",
    "location": "Bangalore"
+  },
+  {
+   "key": "stations|customersuccess",
+   "first_seen": "2026-12-15T04:56:06.000Z",
+   "company": "Station-S",
+   "role": "Customer Success",
+   "ppo_ctc": "5.5 LPA",
+   "location": "Sri City",
+   "deadline": "today 5 pm",
+   "other_criteria": "MBA graduates can apply, 2027 Batch",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA graduates can apply, 2027 Batch"
+   ],
+   "updated": "2026-12-15T04:56:06.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2780fba30aa4ce"
   }
  ],
  "shortlists": []
