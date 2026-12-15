@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T10:15:35.026Z",
+ "updated_at": "2026-12-15T10:35:16.328Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2432,6 +2432,22 @@
    ],
    "updated": "2026-12-15T10:07:31.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2792d7c6dd0332"
+  },
+  {
+   "key": "strandlifescience|",
+   "first_seen": "2026-12-15T10:33:21.000Z",
+   "company": "Strand Life Science",
+   "ppo_ctc": "3.6 LPA",
+   "deadline": "tomorrow at 11 am",
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-15T10:33:21.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27944773849d54"
   }
  ],
  "shortlists": []
