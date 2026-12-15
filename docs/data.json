@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T09:02:14.978Z",
+ "updated_at": "2026-12-15T09:08:22.347Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2388,6 +2388,25 @@
    ],
    "updated": "2026-12-15T09:00:31.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a278ef713e3c160"
+  },
+  {
+   "key": "tensorgo|promptengineerinterncomputervisioninternfoundersofficeinternfullstackintern",
+   "first_seen": "2026-12-15T09:07:07.000Z",
+   "company": "TensorGo",
+   "role": "Prompt Engineer Intern / Computer Vision Intern / Founder's Office Intern / Full Stack Intern",
+   "stipend": "INR 15,000/20,000per month",
+   "ppo_ctc": "Up to INR 6 LPA",
+   "location": "Hyderabad – Work from Office",
+   "apply_link": "https://tensorgo.com/careers/prompt-engineer-intern",
+   "other_criteria": "2027 Batch, unplaced",
+   "apply_via": "Other / see mail",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "2027 Batch, unplaced"
+   ],
+   "updated": "2026-12-15T09:07:07.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a278f550fe0b323"
   }
  ],
  "shortlists": []
