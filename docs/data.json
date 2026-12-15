@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T03:14:24.072Z",
+ "updated_at": "2026-12-15T04:22:21.396Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2236,6 +2236,35 @@
    ],
    "updated": "2026-12-15T03:12:56.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a277b13a9538dc2"
+  },
+  {
+   "key": "volvogroup|",
+   "first_seen": "2026-09-25T09:41:04.000Z",
+   "company": "Volvo Group India Pvt. Ltd.",
+   "stipend": "INR 30,000",
+   "apply_link": "www.volvo.com",
+   "deadline": "16th December 2026 9.00 am",
+   "min_cgpa": 6.5,
+   "min_10th": 65,
+   "min_12th": 65,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Mechanical",
+    "Automobile",
+    "Industrial Production",
+    "Machine Design"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Mechanical, Automobile, Industrial Production, Machine Design)",
+    "2027 Batch, No Standing Arrears"
+   ],
+   "updated": "2026-12-15T04:19:46.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a0d7f1b6042c603",
+   "role": "Dream Internship",
+   "location": "Bangalore"
   }
  ],
  "shortlists": []
