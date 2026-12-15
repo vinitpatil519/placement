@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T11:41:18.538Z",
+ "updated_at": "2026-12-15T03:14:24.072Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2209,6 +2209,33 @@
    ],
    "updated": "2026-12-14T11:02:11.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27438853067e14"
+  },
+  {
+   "key": "unilever|dreamcoreinternship",
+   "first_seen": "2026-12-15T03:12:56.000Z",
+   "company": "UNILEVER",
+   "role": "Dream Core Internship",
+   "stipend": "30000",
+   "ppo_ctc": "NIL",
+   "location": "Pan India",
+   "apply_link": "www.unilever.com",
+   "deadline": "15 th Dec 2026 (6.00 pm)",
+   "min_cgpa": 7.5,
+   "min_10th": 71.25,
+   "min_12th": 71.25,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, % in X and XII – 75% or 7.5 CGPA, in Pursuing Degree – 75% or 7.5 CGPA, in UG (for PGs) – 75% or 7.5 CGPA, No Standing Arrears",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech Chemical"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (B.Tech Chemical)",
+    "2027 Batch, % in X and XII – 75% or 7.5 CGPA, in Pursuing Degree – 75% or 7.5 CGPA, in UG (for PGs) – 75% or 7.5 CGPA, No Standing Arrears"
+   ],
+   "updated": "2026-12-15T03:12:56.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a277b13a9538dc2"
   }
  ],
  "shortlists": []
