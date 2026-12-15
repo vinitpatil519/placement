@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T05:21:13.034Z",
+ "updated_at": "2026-12-15T05:22:14.103Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2329,6 +2329,33 @@
    ],
    "updated": "2026-12-15T05:06:18.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27818f343091d4"
+  },
+  {
+   "key": "sigmainfosolutions|",
+   "first_seen": "2026-12-15T05:26:24.000Z",
+   "company": "Sigma Infosolutions",
+   "stipend": "Rs. 35k per month",
+   "ppo_ctc": "8LPA",
+   "location": "Ahmedabad, Jodhpur",
+   "deadline": "16-12-2026 (9.00 am)",
+   "min_cgpa": 9,
+   "min_10th": 80,
+   "min_12th": 80,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, No active or passive backlogs, Minimum 6 months internship duration",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "CSE",
+    "IT related branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "CGPA 8.4 < 9",
+    "12th 72% < 80%",
+    "2027 Batch, No active or passive backlogs, Minimum 6 months internship duration"
+   ],
+   "updated": "2026-12-15T05:26:24.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27825d995b45b6"
   }
  ],
  "shortlists": []
