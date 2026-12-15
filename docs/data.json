@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T08:49:29.963Z",
+ "updated_at": "2026-12-15T08:52:17.406Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2356,6 +2356,20 @@
    ],
    "updated": "2026-12-15T05:26:24.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27825d995b45b6"
+  },
+  {
+   "key": "sentrixrobotics|hardwareengineerspcbdesignerselectricalsensorsexpertsphysicalairesearcherssoftwaremlengineerswebdevelopersdataprocessingenterprisesalesmanagersfoundersofficeforproduct",
+   "first_seen": "2026-12-15T08:50:56.000Z",
+   "company": "Sentrix Robotics",
+   "role": "Hardware Engineers (PCB Designers, Electrical & Sensors experts), Physical AI Researchers, Software & ML Engineers (Web developers, Data Processing), Enterprise Sales Managers, Founder's Office for Product",
+   "apply_link": "https://forms.gle/2HruYj38ztV8L5838",
+   "apply_via": "Other / see mail",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail"
+   ],
+   "updated": "2026-12-15T08:50:56.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a278e61d10746bb"
   }
  ],
  "shortlists": []
