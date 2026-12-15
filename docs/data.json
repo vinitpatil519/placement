@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T10:35:16.328Z",
+ "updated_at": "2026-12-15T18:39:57.702Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2448,6 +2448,28 @@
    ],
    "updated": "2026-12-15T10:33:21.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27944773849d54"
+  },
+  {
+   "key": "v4cai|marketinginternshipjdr2scoordinator",
+   "first_seen": "2026-12-15T12:10:47.000Z",
+   "company": "v4c.ai",
+   "role": "Marketing Internship / JD - R2s Coordinator",
+   "stipend": "15,000 INR per month",
+   "ppo_ctc": "5 LPA",
+   "location": "Remote",
+   "deadline": "9 am tomorrow",
+   "other_criteria": "Batch: 2027",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "MBA (Marketing specialization)"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (MBA (Marketing specialization))",
+    "Batch: 2027"
+   ],
+   "updated": "2026-12-15T12:10:47.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2799da688972ef"
   }
  ],
  "shortlists": []
