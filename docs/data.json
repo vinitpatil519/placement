@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T08:58:21.881Z",
+ "updated_at": "2026-12-15T09:02:14.978Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2370,6 +2370,24 @@
    ],
    "updated": "2026-12-15T08:50:56.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a278e61d10746bb"
+  },
+  {
+   "key": "ausmallfinancebank|bankofficercorporatesalary",
+   "first_seen": "2026-12-15T09:00:31.000Z",
+   "company": "AU Small Finance Bank",
+   "role": "Bank Officer - Corporate Salary",
+   "ppo_ctc": "4.5 LPA",
+   "location": "Chennai",
+   "deadline": "10 am tomorrow",
+   "other_criteria": "Fluent English communication is mandatory, should be ready for field sales. Target audience: MBA 2027",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "Fluent English communication is mandatory, should be ready for field sales. Target audience: MBA 2027"
+   ],
+   "updated": "2026-12-15T09:00:31.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a278ef713e3c160"
   }
  ],
  "shortlists": []
