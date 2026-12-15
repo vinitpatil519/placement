@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T04:58:23.144Z",
+ "updated_at": "2026-12-15T05:07:36.929Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2308,6 +2308,28 @@
    ],
    "updated": "2026-12-15T04:58:13.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a278101d9ffde50"
+  },
+  {
+   "key": "reyanbiochem|medicalsalesrepresentative",
+   "first_seen": "2026-12-15T05:06:18.000Z",
+   "company": "Reyan Bio Chem Private Limited",
+   "role": "MEDICAL SALES REPRESENTATIVE",
+   "stipend": "15,000",
+   "ppo_ctc": "to be decided",
+   "location": "Multiple Locations / Assigned Territories",
+   "deadline": "10 am tomorrow",
+   "other_criteria": "2027 Batch, Life Science Students",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Bio Tech related Branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Bio Tech related Branches)",
+    "2027 Batch, Life Science Students"
+   ],
+   "updated": "2026-12-15T05:06:18.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27818f343091d4"
   }
  ],
  "shortlists": []
