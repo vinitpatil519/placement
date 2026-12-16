@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T11:25:17.982Z",
+ "updated_at": "2026-12-16T18:39:54.737Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2536,6 +2536,33 @@
    ],
    "updated": "2026-12-16T11:11:24.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27e8daec941d70"
+  },
+  {
+   "key": "srajagopalandco|internshipcumassistanttomd",
+   "first_seen": "2026-12-16T12:21:57.000Z",
+   "company": "S.Rajagopal and Co",
+   "role": "Internship cum Assistant to MD",
+   "stipend": "10000 per month",
+   "ppo_ctc": "23600 per month",
+   "location": "Vellore Predominantly & CHennai",
+   "apply_link": "www.srajagopalandco.in",
+   "deadline": "17-12-2026 (3.00 pm)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech Civil"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (B.Tech Civil)",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-16T12:21:57.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27ec8a379969db"
   }
  ],
  "shortlists": []
