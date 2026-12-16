@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T03:03:17.324Z",
+ "updated_at": "2026-12-16T04:35:15.954Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2470,6 +2470,33 @@
    ],
    "updated": "2026-12-15T12:10:47.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2799da688972ef"
+  },
+  {
+   "key": "infosys|engineer",
+   "first_seen": "2026-12-16T04:35:32.000Z",
+   "company": "Infosys",
+   "role": "Engineer",
+   "ppo_ctc": "3.6 LPA",
+   "deadline": "17-12-2026 9AM",
+   "arrears_allowed": 0,
+   "other_criteria": "Batch: 2027; Course: Bachelor's degree (BE / BTech); No active backlogs",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Mechanical",
+    "Aeronautical",
+    "Automobile",
+    "Production",
+    "Civil",
+    "Electrical engineering",
+    "allied branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "Branch not listed (Mechanical, Aeronautical, Automobile, Production, Civil, Electrical engineering, allied branches)",
+    "Batch: 2027; Course: Bachelor's degree (BE / BTech); No active backlogs"
+   ],
+   "updated": "2026-12-16T04:35:32.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27d21f1619b5ea"
   }
  ],
  "shortlists": []
