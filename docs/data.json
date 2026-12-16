@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T04:35:15.954Z",
+ "updated_at": "2026-12-16T06:54:22.141Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2497,6 +2497,24 @@
    ],
    "updated": "2026-12-16T04:35:32.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27d21f1619b5ea"
+  },
+  {
+   "key": "izmomicrosystems|cryptographyinternsmathematics",
+   "first_seen": "2026-12-16T06:52:45.000Z",
+   "company": "izmo Microsystems Pvt Limited",
+   "role": "Cryptography Interns — Mathematics",
+   "stipend": "10,000/month",
+   "ppo_ctc": "340000",
+   "deadline": "10 am tomorrow",
+   "other_criteria": "MSc in Mathematics, Applied Mathematics, Statistics, Cryptography or a related discipline; 2027 Batch",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MSc in Mathematics, Applied Mathematics, Statistics, Cryptography or a related discipline; 2027 Batch"
+   ],
+   "updated": "2026-12-16T06:52:45.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27da0d43f0a3f2"
   }
  ],
  "shortlists": []
