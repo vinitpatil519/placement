@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T06:54:22.141Z",
+ "updated_at": "2026-12-16T09:30:16.297Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2438,16 +2438,18 @@
    "first_seen": "2026-12-15T10:33:21.000Z",
    "company": "Strand Life Science",
    "ppo_ctc": "3.6 LPA",
-   "deadline": "tomorrow at 11 am",
-   "other_criteria": "2027 Batch",
+   "deadline": "11 am tomorrow",
+   "other_criteria": "2027 Batch, Medical Genetics / Human Genetics background",
    "apply_via": "NeoPAT only",
    "eligible": "check",
    "reasons": [
     "No criteria found in mail",
-    "2027 Batch"
+    "2027 Batch, Medical Genetics / Human Genetics background"
    ],
-   "updated": "2026-12-15T10:33:21.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a27944773849d54"
+   "updated": "2026-12-16T09:28:36.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27944773849d54",
+   "role": "Cytogenetics Interns",
+   "stipend": "unpaid"
   },
   {
    "key": "v4cai|marketinginternshipjdr2scoordinator",
