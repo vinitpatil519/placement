@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:39:54.737Z",
+ "updated_at": "2026-12-16T18:40:24.026Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2563,6 +2563,34 @@
    ],
    "updated": "2026-12-16T12:21:57.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27ec8a379969db"
+  },
+  {
+   "key": "synergymaritime|fullstackengineer",
+   "first_seen": "2026-12-16T12:40:35.000Z",
+   "company": "Synergy Maritime Private Limited",
+   "role": "Full Stack Engineer",
+   "stipend": "25,000 per month",
+   "ppo_ctc": "6,50,000",
+   "location": "Chennai",
+   "apply_link": "www.synergymarinegroup.com",
+   "deadline": "17-12-2026 (3.00 pm)",
+   "min_cgpa": 8.5,
+   "min_10th": 75,
+   "min_12th": 75,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech (CSE and IT related branches)"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "CGPA 8.4 < 8.5",
+    "12th 72% < 75%",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-16T12:40:35.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a27ed9b99296706"
   }
  ],
  "shortlists": []
