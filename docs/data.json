@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T05:25:16.037Z",
+ "updated_at": "2026-12-17T06:14:19.867Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2702,6 +2702,31 @@
    ],
    "updated": "2026-12-17T05:24:39.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a28275124c33eab"
+  },
+  {
+   "key": "atirobotics|graduateengineertraineegetinternhardwareproductmanagement",
+   "first_seen": "2026-12-17T06:17:33.000Z",
+   "company": "Ati Robotics",
+   "role": "Graduate Engineer Trainee (GET) / Intern – Hardware Product Management",
+   "stipend": "35K",
+   "ppo_ctc": "8-9 LPA",
+   "location": "Bengaluru",
+   "deadline": "18-12-2026 (9.00 am)",
+   "other_criteria": "Final-year in B.Tech (Mechanical, Electronics, Mechatronics, or Robotics) or M.Tech (CSE and IT related branches)",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "Mechanical",
+    "Electronics",
+    "Mechatronics",
+    "Robotics",
+    "CSE and IT related branches"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "Final-year in B.Tech (Mechanical, Electronics, Mechatronics, or Robotics) or M.Tech (CSE and IT related branches)"
+   ],
+   "updated": "2026-12-17T06:17:33.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a282a16f0429833"
   }
  ],
  "shortlists": []
