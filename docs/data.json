@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T04:29:32.105Z",
+ "updated_at": "2026-12-17T05:25:16.037Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2689,18 +2689,19 @@
    "min_10th": 74.1,
    "min_12th": 74.1,
    "arrears_allowed": 0,
-   "other_criteria": "2027 Batch",
+   "other_criteria": "No Standing Arrears",
    "apply_via": "NeoPAT only",
    "branches": [
-    "All B.Tech (CSE/IT) related branches."
+    "All B.Tech (CSE/IT) related branches",
+    "All B.Tech Mechanical related branches"
    ],
    "eligible": "no",
    "reasons": [
     "12th 72% < 74.1%",
-    "2027 Batch"
+    "No Standing Arrears"
    ],
-   "updated": "2026-12-17T04:29:34.000Z",
-   "mail_link": "https://mail.google.com/mail/#all/1a157ef7a37612d9"
+   "updated": "2026-12-17T05:24:39.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a28275124c33eab"
   }
  ],
  "shortlists": []
