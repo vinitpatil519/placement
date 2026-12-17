@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:40:24.026Z",
+ "updated_at": "2026-12-17T04:29:32.105Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2591,6 +2591,116 @@
    ],
    "updated": "2026-12-16T12:40:35.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a27ed9b99296706"
+  },
+  {
+   "key": "nvidia|systemsoftwareintern",
+   "first_seen": "2026-10-20T06:11:34.000Z",
+   "company": "NVIDIA",
+   "role": "System Software Intern",
+   "stipend": "INR 100,000 per month",
+   "location": "Pune & Bengaluru",
+   "apply_link": "www.nvidia.com",
+   "deadline": "20th October 2026 (6.30 pm)",
+   "min_cgpa": 7.5,
+   "min_10th": 75,
+   "min_12th": 75,
+   "arrears_allowed": 0,
+   "other_criteria": "75% or 7.5 CGPA in UG (for PGs), No Standing Arrears, 2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech (CSE/IT) related branches",
+    "All M.Tech & M.Tech 5 yrs Int (CSE/IT) related branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 75%",
+    "75% or 7.5 CGPA in UG (for PGs), No Standing Arrears, 2027 Batch"
+   ],
+   "updated": "2026-10-20T06:11:34.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a157ef7a37612d9"
+  },
+  {
+   "key": "nvidia|hardwareengineeringintern",
+   "first_seen": "2026-10-20T06:17:24.000Z",
+   "company": "NVIDIA",
+   "role": "Hardware Engineering Intern",
+   "stipend": "INR 1,00,000 per month",
+   "location": "Bangalore / Hyderabad",
+   "apply_link": "www.nvidia.com",
+   "deadline": "20th October 2026 (6.30 pm)",
+   "min_cgpa": 7.8,
+   "min_10th": 74.1,
+   "min_12th": 74.1,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "EEE",
+    "ECE",
+    "CSE",
+    "IT",
+    "EE"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 74.1%",
+    "2027 Batch"
+   ],
+   "updated": "2026-10-20T06:17:24.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a157ef7a37612d9"
+  },
+  {
+   "key": "nvidia|systemsoftwareengineerintern",
+   "first_seen": "2026-10-26T11:07:12.000Z",
+   "company": "NVIDIA",
+   "role": "System Software Engineer Intern",
+   "stipend": "INR 1,00,000 per month",
+   "location": "Pune / Bangalore / Hyderabad",
+   "apply_link": "www.nvidia.com",
+   "deadline": "27th October 2026 (12.00 pm)",
+   "min_cgpa": 7.8,
+   "min_10th": 74.1,
+   "min_12th": 74.1,
+   "arrears_allowed": 0,
+   "other_criteria": "78% or 7.8 CGPA in X and XII, in Pursuing Degree, and in UG (for PGs). No Standing Arrears.",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech (CSE/IT/EEE/ECE) related branches",
+    "All M.Tech & M.Tech 5 yrs Int (CSE/IT/EEE/ECE) related branches"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 74.1%",
+    "78% or 7.8 CGPA in X and XII, in Pursuing Degree, and in UG (for PGs). No Standing Arrears."
+   ],
+   "updated": "2026-10-26T11:07:12.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a157ef7a37612d9"
+  },
+  {
+   "key": "nvidia|collegeinternbusinesssystemsanalyst",
+   "first_seen": "2026-12-17T04:29:34.000Z",
+   "company": "NVIDIA",
+   "role": "College Intern – Business Systems Analyst",
+   "stipend": "INR 60,000 per month",
+   "location": "Pune",
+   "apply_link": "www.nvidia.com",
+   "deadline": "17th december 2026 (04.00 pm)",
+   "min_cgpa": 7.8,
+   "min_10th": 74.1,
+   "min_12th": 74.1,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "All B.Tech (CSE/IT) related branches."
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 74.1%",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-17T04:29:34.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a157ef7a37612d9"
   }
  ],
  "shortlists": []
