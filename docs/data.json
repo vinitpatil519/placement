@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T07:20:21.122Z",
+ "updated_at": "2026-12-17T10:18:19.420Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2727,6 +2727,42 @@
    ],
    "updated": "2026-12-17T06:17:33.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a282a16f0429833"
+  },
+  {
+   "key": "damacpropertiescollc|intern",
+   "first_seen": "2026-12-17T10:16:59.000Z",
+   "company": "DAMAC Properties Co. LLC",
+   "role": "Intern",
+   "stipend": "45000",
+   "ppo_ctc": "11 LPA (If Converted)",
+   "location": "Bengaluru, India",
+   "apply_link": "https://www.damacproperties.com/en/",
+   "deadline": "18th December 2026 (12.00 Noon)",
+   "min_cgpa": 6,
+   "min_10th": 60,
+   "min_12th": 60,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch, 60% or 6.0 CGPA in Pursuing Degree and UG (for PGs), No Standing Arrears, Selected candidates will be required to undergo a one-year internship",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech Computer Science and Engineering (Data Analytics)",
+    "B.Tech. Computer Science and Engineering (Data Science)",
+    "B.Tech. Computer Science and Engineering (Artificial Intelligence and Robotics)",
+    "B.Tech. Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+    "B.Tech. Electronics & Communication Engineering (Artificial Intelligence & Cybernetics)",
+    "M.Tech 5 Year Integrated - (Software Engineering)",
+    "M.Tech. Computer Science and Engineering (Artificial Intelligence and Machine Learning).",
+    "M. Tech (CSE - Specialization in Artificial Intelligence & Data Science)",
+    "M.Tech. Artificial Intelligence and Data Science",
+    "M.Tech. Artificial Intelligence and Machine Learning",
+    "M.Sc. Artificial Intelligence & Machine Learning"
+   ],
+   "eligible": "yes",
+   "reasons": [
+    "2027 Batch, 60% or 6.0 CGPA in Pursuing Degree and UG (for PGs), No Standing Arrears, Selected candidates will be required to undergo a one-year internship"
+   ],
+   "updated": "2026-12-17T10:16:59.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a283824c2334cf1"
   }
  ],
  "shortlists": []
