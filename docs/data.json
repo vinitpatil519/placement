@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:18:19.420Z",
+ "updated_at": "2026-12-18T05:17:19.046Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2763,6 +2763,34 @@
    ],
    "updated": "2026-12-17T10:16:59.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a283824c2334cf1"
+  },
+  {
+   "key": "levelshift|traineesoftwareengineerjava",
+   "first_seen": "2026-12-18T05:17:44.000Z",
+   "company": "LevelShift",
+   "role": "Trainee Software Engineer - Java",
+   "ppo_ctc": "INR 4,00,000 - 5,50,000 per annum",
+   "location": "Tamil Nadu, Andhra Pradesh, Telangana & Kerala",
+   "apply_link": "https://forms.gle/matJCEBbuhpPetmA6",
+   "deadline": "Monday, 21st December 2026",
+   "min_10th": 80,
+   "min_12th": 80,
+   "arrears_allowed": 0,
+   "other_criteria": "Qualification: M.Tech; 2027 graduating batch; No gaps in education; Must be available to join immediately; Must not hold any existing job offer; 2027 graduates must be permitted by their college to take up full-time employment immediately; Minimum 80% aggregate in undergraduate studies; Exclusively available for L&T EduTech learners.",
+   "apply_via": "Other / see mail",
+   "branches": [
+    "Computer Science",
+    "Information Technology",
+    "Artificial Intelligence",
+    "Machine Learning"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 80%",
+    "Qualification: M.Tech; 2027 graduating batch; No gaps in education; Must be available to join immediately; Must not hold any existing job offer; 2027 graduates must be permitted by their college to take up full-time employment immediately; Minimum 80% aggregate in undergraduate studies; Exclusively available for L&T EduTech learners."
+   ],
+   "updated": "2026-12-18T05:17:44.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2879512b4da3c1"
   }
  ],
  "shortlists": []
