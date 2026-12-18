@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:39:50.525Z",
+ "updated_at": "2026-12-18T18:40:56.645Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2850,6 +2850,34 @@
    ],
    "updated": "2026-12-18T12:27:43.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a2892051e98c9dc"
+  },
+  {
+   "key": "sargentlundy|superdreaminternship",
+   "first_seen": "2026-12-18T13:34:03.000Z",
+   "company": "Sargent & Lundy",
+   "role": "Super Dream Internship",
+   "stipend": "2,50,000 per month",
+   "ppo_ctc": "₹25,52,000 per annum",
+   "location": "Dubai, UAE",
+   "apply_link": "www.sargentlundy.com",
+   "deadline": "19-12-2026 (5.00 pm)",
+   "min_cgpa": 8,
+   "min_10th": 80,
+   "min_12th": 80,
+   "arrears_allowed": 0,
+   "other_criteria": "2027 Batch",
+   "apply_via": "NeoPAT only",
+   "branches": [
+    "B.Tech. Electrical and Electronics Engineering"
+   ],
+   "eligible": "no",
+   "reasons": [
+    "12th 72% < 80%",
+    "Branch not listed (B.Tech. Electrical and Electronics Engineering)",
+    "2027 Batch"
+   ],
+   "updated": "2026-12-18T13:34:03.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a289576e6a129af"
   }
  ],
  "shortlists": []
