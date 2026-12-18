@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:04:45.189Z",
+ "updated_at": "2026-12-18T18:39:50.525Z",
  "opportunities": [
   {
    "key": "embitel|interntraineesoftwareengineer",
@@ -2813,6 +2813,43 @@
    ],
    "updated": "2026-12-18T09:03:00.000Z",
    "mail_link": "https://mail.google.com/mail/#all/1a28864cba226d08"
+  },
+  {
+   "key": "confluence|hrtrainee",
+   "first_seen": "2026-12-18T12:24:46.000Z",
+   "company": "Confluence",
+   "role": "HR Trainee",
+   "stipend": "INR10,000/- per month",
+   "ppo_ctc": "4,00,000",
+   "deadline": "11 am tomorrow",
+   "other_criteria": "MBA 2027 Batch",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA 2027 Batch"
+   ],
+   "updated": "2026-12-18T12:24:46.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2891d8d0ae2807"
+  },
+  {
+   "key": "deckzi|internsalesmarketing",
+   "first_seen": "2026-12-18T12:27:43.000Z",
+   "company": "Deckzi Solutions Private Limited",
+   "role": "Intern - Sales & Marketing",
+   "stipend": "15000 - ₹20,000 per month",
+   "ppo_ctc": "4.5 LPA - 6 LPA",
+   "location": "Kottivakkam, OMR, Chennai",
+   "deadline": "11 am tomorrow",
+   "other_criteria": "MBA students specializing in Marketing or Sales",
+   "apply_via": "NeoPAT only",
+   "eligible": "check",
+   "reasons": [
+    "No criteria found in mail",
+    "MBA students specializing in Marketing or Sales"
+   ],
+   "updated": "2026-12-18T12:27:43.000Z",
+   "mail_link": "https://mail.google.com/mail/#all/1a2892051e98c9dc"
   }
  ],
  "shortlists": []
